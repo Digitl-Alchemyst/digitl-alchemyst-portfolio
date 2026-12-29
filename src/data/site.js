@@ -1,0 +1,365 @@
+// All site content that changes often lives here: contact details, businesses,
+// client work, live apps, addons, projects and awards.
+// Leave `url` null when a site isn't reachable; cards then show no link.
+
+export const contact = {
+  email: 'digitalalchemiststudios@gmail.com',
+  phone: '(601) 387-2021',
+  phoneHref: 'tel:+16013872021',
+  smsHref: 'sms:+16013872021',
+  site: 'https://www.alchemyst.digital',
+  linkTree: 'https://www.flowcode.com/page/digitalalchemyst',
+  resume: '/Steven-Watkins-Resume.pdf',
+};
+
+export const flagship = {
+  title: 'UnTelevised Media',
+  tag: 'Flagship',
+  img: '/projects/untelevisedmedia.png',
+  description:
+    'An independent news platform I build and run end to end: the public news site, the newsroom CMS and editorial portal behind it, and the live streaming side. It has grown through three generations, from WordPress to a MERN stack to Next.js and Sanity.',
+  tech: ['Next.js 16', 'React 19', 'Sanity', 'Supabase', 'Clerk', 'Stripe'],
+  links: [
+    { label: 'Read UnTelevised Media', url: 'https://untelevised.media' },
+    { label: 'Watch UnTelevised Live', url: 'https://untelevised.live' },
+  ],
+};
+
+export const primaryBusinesses = [
+  {
+    title: 'Decima Tech Solutions',
+    tag: 'Low voltage & IT infrastructure',
+    img: '/work/decima.webp',
+    description:
+      'Networking, security systems and audio-visual installs for businesses and homes across the Southeast. I designed the brand and built the site, including services, a project gallery, a blog and estimate requests.',
+    tech: ['Next.js', 'TypeScript', 'Sanity', 'Tailwind CSS'],
+    url: 'https://www.decimatech.com',
+    cta: 'Visit Decima Tech',
+  },
+  {
+    title: 'Steven Watkins Photography',
+    tag: 'Landscape photography & photojournalism',
+    img: '/work/swphoto.webp',
+    description:
+      'My photography business: galleries, a blog and an online shop on one custom site, managed from its own CMS.',
+    tech: ['Next.js 15', 'TypeScript', 'Sanity', 'Clerk'],
+    url: 'https://www.stevenwatkinsphotography.com',
+    cta: 'Visit SW Photography',
+  },
+];
+
+export const otherBusinesses = [
+  {
+    title: 'Axynite Solutions',
+    tag: 'AI automation & consulting',
+    img: '/work/axynite.webp',
+    description:
+      'Marketing and booking platform for an AI automation consultancy, with case studies, a blog and a consultation flow.',
+    tech: ['Next.js 16', 'Sanity', 'Clerk', 'Stripe'],
+    url: 'https://ai-alchemy.vercel.app',
+    cta: 'Visit Axynite',
+  },
+];
+
+export const clientWork = [
+  {
+    title: 'The Ex-Bankers Toolkit',
+    tag: 'Finance',
+    img: '/work/exbanker.webp',
+    description:
+      'Purchase, refinance and debt-to-income calculators plus a personal finance blog, written by a former mortgage banker.',
+    tech: ['Next.js', 'TypeScript', 'Sanity'],
+    url: 'https://ex-banker.vercel.app',
+    cta: 'Try the calculators',
+  },
+  {
+    title: 'ResellFlips',
+    tag: 'E-commerce',
+    description:
+      'Storefront and content site for liquidation and returns boxes aimed at resellers, with scheduled content publishing.',
+    tech: ['React', 'Vite', 'Supabase'],
+    url: null,
+  },
+  {
+    title: 'Daily Cup of AI',
+    tag: 'Publishing',
+    description:
+      'AI news blog and newsletter with category pages and a custom editorial CMS.',
+    tech: ['Next.js', 'TypeScript', 'Sanity'],
+    url: null,
+  },
+];
+
+export const liveApps = [
+  {
+    title: 'AccessVault',
+    tag: 'Security',
+    img: '/work/accessvault.webp',
+    description:
+      'Password and account manager for businesses, built on post-quantum encryption (ML-KEM and ML-DSA) and a zero-knowledge design.',
+    tech: ['React 19', 'Supabase', 'Vite', 'Playwright'],
+    url: 'https://accessvault.app',
+    cta: 'Try AccessVault',
+  },
+  {
+    title: 'DocuBot',
+    tag: 'AI documents',
+    award: '2nd place, PapaReact SaaS Challenge',
+    img: '/work/docubot.webp',
+    description:
+      'Upload a PDF and ask it questions. Answers come from your own document using retrieval with re-ranking.',
+    tech: ['Next.js', 'LangChain', 'Pinecone', 'Firebase', 'Stripe'],
+    url: 'https://www.docubot.app',
+    cta: 'Chat with a PDF',
+  },
+  {
+    title: 'ContentPilot',
+    tag: 'AI content',
+    award: '1st place, PapaReact AI Agent Challenge',
+    img: '/work/contentpilot.webp',
+    description:
+      'An AI agent that turns a video into blog posts, social posts, titles, transcripts and thumbnails.',
+    tech: ['Next.js', 'Convex', 'Clerk', 'AI SDK'],
+    url: 'https://www.content-pilot.ai',
+    cta: 'Try ContentPilot',
+  },
+  {
+    title: 'Catch Lunch',
+    tag: 'Android app',
+    award: '28th of 2,600+, notJustHackathon',
+    img: '/work/catchlunch.webp',
+    description:
+      'Group lunch without the email chain: vote on a restaurant, split the bill and share rides.',
+    tech: ['React Native', 'Expo', 'Supabase'],
+    url: 'https://www.catch-lunch.com',
+    cta: 'Get the app',
+  },
+  {
+    title: 'Bot Forge',
+    tag: 'AI chatbots',
+    img: '/work/botforge.webp',
+    description:
+      'Build a chatbot from your own knowledge base and embed it on any website with a single line of code. In beta.',
+    tech: ['Next.js', 'OpenAI', 'Clerk', 'Stripe'],
+    url: 'https://bot-forge-psi.vercel.app',
+    cta: 'Join the beta',
+  },
+];
+
+export const upcomingApps = [
+  {
+    title: 'Roots',
+    tag: 'Coming March 13, 2027',
+    description:
+      'A family history app for exploring your tree as landscape, portrait, fan and descendant charts, with a what-if view that passes surnames down the maternal line.',
+    tech: ['Next.js', 'React', 'Supabase'],
+    // TODO: set to the Roots marketing site once its address is settled.
+    url: null,
+  },
+];
+
+export const addons = [
+  {
+    title: 'Azeroth Atlas',
+    tag: 'Map & questing',
+    img: '/addons/azeroth-atlas.webp',
+    logo: '/addons/azeroth-atlas-logo.webp',
+    description:
+      'One map, minimap, quest tracker and dungeon journal for WoW Forever, with route guidance, gathering nodes and 15 map themes.',
+    tech: ['Lua', 'Python tooling'],
+    url: 'https://www.curseforge.com/wow/addons/azeroth-atlas',
+    github: 'https://github.com/Digitl-Alchemyst/azeroth-atlas',
+    cta: 'Get it on CurseForge',
+  },
+  {
+    title: 'Looking for Group Forever',
+    tag: 'Group finder',
+    description:
+      'A filterable group browser: search by role, level and text, then invite or request to join from the list. Works with the minimap and Titan Panel.',
+    tech: ['Lua'],
+    url: 'https://www.curseforge.com/wow/addons/looking-for-group-forever',
+    github: 'https://github.com/Digitl-Alchemyst/lfg-forever',
+    cta: 'Get it on CurseForge',
+  },
+];
+
+const gh = (repo) => `https://github.com/Digitl-Alchemyst/${repo}`;
+const yt = (id) => `https://www.youtube.com/watch?v=${id}`;
+
+// Demos and learning projects. A missing `demo` means the old demo is offline.
+export const projects = [
+  {
+    title: 'QuickMenu',
+    description: 'QR-code menus for restaurants (in development)',
+    img: '/work/quickmenu.webp',
+    demo: 'https://quick-menu.vercel.app',
+  },
+  {
+    title: 'Vagablog',
+    description: 'Travel blog written by an AI',
+    img: '/projects/vagablog.png',
+    demo: 'https://vagablog.vercel.app',
+  },
+  {
+    title: 'Checkmate',
+    description: 'AI-powered to-do list and planner',
+    img: '/projects/checkmate.png',
+    demo: 'https://checkmate-ai.vercel.app',
+    yt: yt('L9NYGsUa5Gc'),
+  },
+  {
+    title: 'Scoop Sustain',
+    description: 'Crowdfunding for creators',
+    img: '/projects/scoopsustain.png',
+    demo: 'https://scoop-sustain.vercel.app',
+  },
+  {
+    title: 'Wander Lodge',
+    description: 'Vacation rental marketplace',
+    img: '/projects/wanderlodge.png',
+    demo: 'https://wander-lodge.vercel.app',
+    yt: yt('Ir8OFrlm4dc'),
+  },
+  {
+    title: 'Regal Stream',
+    description: 'AI movie recommendations',
+    img: '/projects/regalstream.png',
+    demo: 'https://regal-stream.vercel.app',
+    github: gh('regal-stream'),
+  },
+  {
+    title: 'Travel Pass',
+    description: 'Travel booking search',
+    img: '/projects/travelpass.png',
+    demo: 'https://travel-pass-beige.vercel.app',
+    github: gh('travel-pass'),
+    yt: yt('ZtPs9kD9ExY'),
+  },
+  {
+    title: 'Dashy',
+    description: 'Admin dashboard with charts and calendars',
+    img: '/projects/dashy.png',
+    demo: 'https://dashy-mauve-seven.vercel.app',
+    github: gh('Dashy'),
+  },
+  {
+    title: 'Google Shopping',
+    description: 'Shopping search clone',
+    img: '/projects/googleshop.png',
+    demo: 'https://google-shopping.vercel.app',
+    github: gh('google-shopping'),
+    yt: yt('L9NYGsUa5Gc&t=51s'),
+  },
+  {
+    title: "Men's Wearhouse",
+    description: 'Storefront clone',
+    img: '/projects/menswearhouse1.png',
+    demo: 'https://mens-wearhouse.vercel.app',
+    github: gh('mens-wearhouse'),
+  },
+  {
+    title: 'Gypsy v1',
+    description: 'ChatGPT clone, my first JavaScript project',
+    img: '/projects/gypsyv1.png',
+    demo: 'https://gypsy-client.vercel.app',
+    github: gh('Gypsy-v1.1'),
+  },
+  {
+    title: 'Cloud Stash',
+    description: 'Cloud file storage',
+    img: '/projects/cloudstash.png',
+    github: gh('cloud-stash'),
+  },
+  {
+    title: 'Gypsy',
+    description: 'ChatGPT clone, rebuilt in Next.js',
+    img: '/projects/gypsy.png',
+    github: gh('gypsy'),
+  },
+  {
+    title: 'Town Square',
+    description: 'Social network clone',
+    img: '/projects/townsquare.png',
+    github: gh('town-square'),
+  },
+  {
+    title: 'Project Indigo',
+    description: 'MERN admin dashboard',
+    img: '/projects/indigo.png',
+    github: gh('Project-Indigo'),
+  },
+  {
+    title: 'Dynamo',
+    description: 'React admin dashboard',
+    img: '/projects/dynamo.png',
+    github: gh('Dynamo'),
+    yt: yt('nbFMtd9wqmQ'),
+  },
+  {
+    title: 'API PretEnd Point',
+    description: 'Mock API server for front-end work',
+    img: '/projects/apipretend.png',
+    github: gh('API-PretEnd-Point'),
+  },
+];
+
+export const services = [
+  {
+    title: 'Business websites',
+    description:
+      'Fast, search-friendly sites with a CMS you can update yourself.',
+  },
+  {
+    title: 'Web & mobile apps',
+    description:
+      'From idea to launch: accounts, payments, dashboards and real-time features.',
+  },
+  {
+    title: 'AI & automation',
+    description:
+      'Chatbots trained on your content, AI agents, and workflows that remove busywork.',
+  },
+  {
+    title: 'Brand & media',
+    description:
+      'Logos, graphics, photography and video that match the site they live on.',
+  },
+];
+
+export const awards = [
+  {
+    place: '1st place',
+    title: '3-Day AI Agent SaaS Challenge',
+    host: 'PapaReact',
+    date: 'March 2025',
+    detail:
+      'Won with ContentPilot. Over 6,000 people entered and fewer than 250 finished.',
+    prize: 'MacBook Pro M4, PAPA Diamond Lifetime Membership, Clerk swag pack',
+    url: 'https://www.content-pilot.ai',
+  },
+  {
+    place: '2nd place',
+    title: '3-Day Full Stack SaaS Challenge',
+    host: 'PapaReact',
+    date: 'August 2024',
+    detail: 'Won with DocuBot, against 4,000 contestants.',
+    prize:
+      'Keychron K2 keyboard, PAPA Platinum Lifetime Membership, Clerk swag pack',
+    url: 'https://www.docubot.app',
+  },
+  {
+    place: '28th of 2,600+',
+    title: 'notJustHackathon',
+    host: 'notJustDev',
+    date: 'December 2024',
+    detail: 'Built Catch Lunch, my first mobile app, in a month.',
+    url: 'https://www.catch-lunch.com',
+  },
+];
+
+export const achievements = [
+  'Recognized as the most helpful participant in both PapaReact challenges',
+  'Core contributor to bolt.diy, the open-source AI app builder',
+  'Two World of Warcraft addons published on CurseForge',
+  "Dean's Scholar and President's List, Hinds Community College",
+];

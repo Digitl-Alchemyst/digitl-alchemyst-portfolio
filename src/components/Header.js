@@ -4,21 +4,23 @@ import Socials from './Socials';
 
 const Header = () => {
   return (
-    <header className='fixed z-30 flex w-full items-center px-16 xl:h-[90px] xl:px-0'>
+    <header className='fixed top-0 z-30 flex w-full items-center bg-pagebg/80 px-5 backdrop-blur-sm md:px-10 xl:h-[90px] xl:px-0'>
       <div className='mx-auto w-full xl:px-20'>
-        <div className='flex flex-col items-center justify-between gap-y-2 py-6 lg:flex-row w-full'>
+        <div className='flex w-full flex-col items-center justify-between py-4 lg:flex-row'>
           {/* Logo */}
           <Link href='/'>
             <Image
               src='/svgs/logo.svg'
-              alt=''
+              alt='Steven Watkins, Digitl Alchemyst: home'
               width={420}
               height={69}
               priority={true}
             />
           </Link>
           {/* Socials */}
-          <Socials />
+          <div className='hidden lg:block'>
+            <Socials />
+          </div>
         </div>
       </div>
     </header>

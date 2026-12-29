@@ -9,6 +9,7 @@
     "lint": "next lint",
     "check": "prettier --check .",
     "format": "prettier --write .",
+    "resume:pdf": "node scripts/resume-pdf.mjs",
     "deploy": "npx vercel",
     "prod": "npx vercel --prod"
   },

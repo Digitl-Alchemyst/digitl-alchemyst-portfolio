@@ -84,7 +84,7 @@ module.exports = {
         alchemy: 'url("/bg-alchemy.png")',
         circles: 'url("/bg-circles.png")',
         circleStar: 'url("/circle-star.svg")',
-        site: 'url("/sgvs/hs.svg")',
+        site: 'url("/svgs/hs.svg")',
       },
       animation: {
         'spin-slow': 'spin 6s linear infinite',

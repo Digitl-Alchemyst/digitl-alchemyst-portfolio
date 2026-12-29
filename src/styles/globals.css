@@ -63,7 +63,7 @@ body {
   }
   .page {
     /* min-h-screen NEW h-screen OLD */
-    @apply min-h-screen w-full overflow-scroll bg-site bg-cover bg-no-repeat text-slate-300 overflow-x-hidden scrollbar-hide;
+    @apply min-h-screen w-full overflow-scroll text-slate-300 overflow-x-hidden scrollbar-hide;
   }
   .h1 {
     @apply mb-8 text-[35px] font-bold leading-tight md:text-[60px] md:leading-[1.3];
@@ -90,5 +90,31 @@ body {
   }
   .button {
     @apply flex items-center rounded-lg border border-solid border-accent bg-slate-800/60 p-3 px-6 text-lg font-semibold text-light neon-emerald hover:border-accent2 hover:bg-accent hover:text-dark hover:neon-sky;
+  }
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #4caf50;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  @page {
+    size: letter;
+    margin: 0.5in;
+  }
+  body {
+    background: white !important;
   }
 }

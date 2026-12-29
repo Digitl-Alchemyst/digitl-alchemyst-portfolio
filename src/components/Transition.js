@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion';
+import useReducedMotion from '@/hooks/useReducedMotion';
 
 const transitionVariants = {
   initial: {
@@ -16,6 +17,9 @@ const transitionVariants = {
 };
 
 const Transition = () => {
+  const reduceMotion = useReducedMotion();
+  if (reduceMotion) return null;
+
   return (
     <>
       <motion.div
@@ -24,7 +28,7 @@ const Transition = () => {
         initial='initial'
         animate='animate'
         exit='exit'
-        transition={{ delay: 0.2, duration: 0.6, ease: 'easeInOut' }}
+        transition={{ delay: 0, duration: 0.35, ease: 'easeInOut' }}
       />
       <motion.div
         className='fixed bottom-0 right-full top-0 z-30 h-screen w-screen bg-[#1e82e0]/40'
@@ -32,7 +36,7 @@ const Transition = () => {
         initial='initial'
         animate='animate'
         exit='exit'
-        transition={{ delay: 0.4, duration: 0.6, ease: 'easeInOut' }}
+        transition={{ delay: 0.06, duration: 0.35, ease: 'easeInOut' }}
       />
       <motion.div
         className='fixed bottom-0 right-full top-0 z-30 h-screen w-screen bg-[#1c92ff]/40'
@@ -40,7 +44,7 @@ const Transition = () => {
         initial='initial'
         animate='animate'
         exit='exit'
-        transition={{ delay: 0.6, duration: 0.6, ease: 'easeInOut' }}
+        transition={{ delay: 0.12, duration: 0.35, ease: 'easeInOut' }}
       />
     </>
   );

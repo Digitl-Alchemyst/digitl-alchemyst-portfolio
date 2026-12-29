@@ -1,139 +1,130 @@
-/* eslint-disable react/function-component-definition */
-import ParticlesContainer from '@/c/ParticlesContainer';
-import { easeInOut, motion } from 'framer-motion';
-import { fadeIn } from '#/variants';
-import Profile from '@/c/Profile';
-import Layout from '@/c/Layout';
+import Head from 'next/head';
 import Link from 'next/link';
-import { LinkArrow } from '@/c/Icons';
-import ProjectsBtn from '@/components/ProjectsBtn';
+import { motion } from 'framer-motion';
+import { fadeIn } from '#/variants';
+import ParticlesContainer from '@/c/ParticlesContainer';
+import Profile from '@/c/Profile';
+import Flagship from '@/c/Flagship';
+import WorkCard from '@/c/WorkCard';
+import Section from '@/c/Section';
+import Awards from '@/c/Awards';
+import ContactBanner from '@/c/ContactBanner';
+import { addons, liveApps, primaryBusinesses, services } from '@/data/site';
 
 const Home = () => {
   return (
-    <main className='h-[100vh] max-h-screen'>
-      {/* BG Image Layers */}
-      <div className='translate-z-0 absolute h-full w-full bg-none mix-blend-color-dodge xl:bg-explosion xl:bg-cover xl:bg-right xl:bg-no-repeat' />
-      <div className='translate-z-0 absolute h-full w-full animate-pulse bg-none mix-blend-color-dodge xl:bg-alchemy xl:bg-cover xl:bg-bottom  xl:bg-no-repeat' />
-      <ParticlesContainer />
+    <>
+      <Head>
+        <title key='page-title'>
+          Steven Watkins | Websites, apps & AI by Digitl Alchemyst
+        </title>
+      </Head>
+      <main className='relative !block'>
+        <div className='translate-z-0 absolute inset-x-0 top-0 h-screen bg-none mix-blend-color-dodge xl:bg-explosion xl:bg-cover xl:bg-right xl:bg-no-repeat' />
+        <ParticlesContainer />
 
-      <Layout className=''>
-        {/* Page Content */}
-        <div className='flex w-full items-center justify-between'>
-          {/* Left Side Content */}
-          <div className='flex w-auto flex-col items-center xl:w-1/2 xl:pt-36'>
-            {/* Title */}
-            <motion.h1
-              variants={fadeIn('down', 0.3)}
+        <div className='relative mx-auto w-full max-w-7xl px-5 pb-36 md:px-10 xl:pb-24 xl:pr-28'>
+          {/* Hero */}
+          <div className='flex min-h-screen items-center justify-between gap-10 pt-28'>
+            <motion.div
+              variants={fadeIn('up', 0.1)}
               initial='hidden'
               animate='show'
-              exit='hidden'
-              className='h1 z-40 md:mt-20 xl:mt-0'
+              className='relative z-10 max-w-2xl'
             >
-              <span className='text-accent'> Digitl Alchemyst</span>{' '}
-              <span className='text-3xl'>Steven Watkins</span>
-            </motion.h1>
-            <motion.h2
-              variants={fadeIn('down', 0.3)}
-              initial='hidden'
-              animate='show'
-              exit='hidden'
-              className='h2 z-40 mb-15'
-            >
-              Transforming Ideas Into{' '}
-              <span className='text-accent2'> Digital Reality</span>{' '}
-            </motion.h2>
-
-            {/* Bio  */}
-            <motion.p
-              variants={fadeIn('down', 0.4)}
-              initial='hidden'
-              animate='show'
-              exit='hidden'
-              // Removed max-w-xl lg:max-w-lg xl:max-w-xl
-              className='z-40 mx-auto my-2 mb-10 rounded-lg border border-solid border-accent2/30 bg-slate-700/80 px-3 py-5 text-xs text-sky-300 md:text-sm xl:mx-0 xl:text-lg'
-            >
-              An accomplished and versatile technology entrepreneur and artist,
-              I have honed my skills through self-guided exploration and
-              hands-on experience. My deep knowledge spans a wide array of
-              programming and development software, allowing me to tackle
-              diverse challenges and deliver innovative solutions. With a
-              passion for both technology and artistic expression, I bring a
-              unique perspective to every project I undertake. Through my
-              entrepreneurial journey, I have demonstrated the ability to adapt
-              to rapidly evolving technologies and leverage them to create
-              impactful and visually captivating experiences. Whether it&apos;s
-              developing cutting-edge applications or crafting visually stunning
-              designs, I thrive on pushing boundaries and exploring new
-              possibilities. With my combination of technical proficiency,
-              artistic vision, and entrepreneurial spirit, I am poised to make a
-              significant impact in the ever-evolving landscape of technology
-              and art.
-            </motion.p>
-
-            {/* CTA Buttons */}
-            <div className='mt-2 flex items-center gap-8 self-center'>
-              <motion.div
-                variants={fadeIn('down', 0.5)}
-                initial='hidden'
-                animate='show'
-                exit='hidden'
-                className='justify-centerflex'
-              >
-                <Link
-                  href='/Steven-Watkins-Dev-Resume.pdf'
-                  target='_blank'
-                  className='button py-4 text-xs sm:py-3 sm:text-lg'
-                  download={true}
-                >
-                  My Resume
-                  <LinkArrow className='ml-2 w-4 sm:w-6' />
+              <h1 className='h1 !mb-6 text-white'>
+                Websites and apps that{' '}
+                <span className='text-accent'>bring in business</span>
+              </h1>
+              <p className='mb-8 text-lg text-white/80'>
+                I&apos;m Steven Watkins, also known as Digitl Alchemyst. I
+                design, build and run sites, apps and AI tools, both for clients
+                and for my own companies.
+              </p>
+              <div className='flex flex-wrap gap-4'>
+                <Link href='/contact' className='button'>
+                  Start a project
                 </Link>
-              </motion.div>
-
-              <motion.div
-                variants={fadeIn('down', 0.5)}
-                initial='hidden'
-                animate='show'
-                exit='hidden'
-                className='flex justify-center'
-              >
                 <Link
-                  href='mailto:digitalalchemiststudios@gmail.com'
-                  target='_blank'
-                  className='button py-4 text-xs sm:py-3 sm:text-lg'
+                  href='/apps'
+                  className='flex items-center rounded-lg px-4 py-3 text-lg font-semibold text-white underline decoration-accent2 underline-offset-8 hover:text-accent2'
                 >
-                  Let&apos;s Connect
+                  Try my apps
                 </Link>
-              </motion.div>
-            </div>
-
-            {/* Animated Buttons */}
-            {/* <motion.div
-              variants={fadeIn('up', 0.5)}
+              </div>
+            </motion.div>
+            <motion.div
+              variants={fadeIn('up', 0.2)}
               initial='hidden'
               animate='show'
-              exit='hidden'
-              className='hidden justify-center xl:flex mt-4 pb-2'
+              className='hidden w-[38%] shrink-0 lg:block'
             >
-              <ProjectsBtn />
-            </motion.div> */}
+              <Profile />
+            </motion.div>
           </div>
 
-          {/* Avatar Image  */}
-          <motion.div
-            variants={fadeIn('up', 0.5)}
-            initial='hidden'
-            animate='show'
-            exit='hidden'
-            transition={{ duration: 1, ease: easeInOut }}
-            // removed xl:max-w-none added w-1/2
-            className='absolute right-[15%] top-[40%] hidden max-h-[25%] w-full  max-w-[25%] items-center xl:mr-12 xl:flex'
+          <Section title='Flagship: independent news, built from scratch'>
+            <Flagship />
+          </Section>
+
+          <Section
+            title='Businesses'
+            intro='Two companies I built the brand and website for.'
           >
-            <Profile />
-          </motion.div>
+            <div className='grid gap-8 lg:grid-cols-2'>
+              {primaryBusinesses.map((item) => (
+                <WorkCard key={item.title} item={item} large />
+              ))}
+            </div>
+            <Link
+              href='/work'
+              className='mt-6 inline-block py-3 font-semibold text-accent hover:text-accent2'
+            >
+              See all businesses and client work
+            </Link>
+          </Section>
+
+          <Section
+            title='Live apps'
+            intro='Products I designed, built and launched. Go ahead and use them.'
+          >
+            <div className='grid gap-8 md:grid-cols-2 lg:grid-cols-3'>
+              {liveApps.slice(0, 3).map((item) => (
+                <WorkCard key={item.title} item={item} />
+              ))}
+            </div>
+            <Link
+              href='/apps'
+              className='mt-6 inline-block py-3 font-semibold text-accent hover:text-accent2'
+            >
+              See all {liveApps.length} apps and {addons.length} WoW addons
+            </Link>
+          </Section>
+
+          <Section id='services' title='What I can build for you'>
+            <dl className='grid gap-x-12 gap-y-8 md:grid-cols-2'>
+              {services.map((service) => (
+                <div
+                  key={service.title}
+                  className='border-white/15 border-t pt-4'
+                >
+                  <dt className='text-lg font-semibold text-white'>
+                    {service.title}
+                  </dt>
+                  <dd className='mt-1 text-white/70'>{service.description}</dd>
+                </div>
+              ))}
+            </dl>
+          </Section>
+
+          <Section id='awards' title='Awards and achievements'>
+            <Awards />
+          </Section>
+
+          <ContactBanner />
         </div>
-      </Layout>
-    </main>
+      </main>
+    </>
   );
 };
 

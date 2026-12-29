@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import {
   RiYoutubeLine,
   RiInstagramLine,
@@ -7,55 +6,71 @@ import {
   RiGithubLine,
   RiLinkedinLine,
 } from 'react-icons/ri';
-import { easeInOut, motion } from 'framer-motion';
-
-const MotionLink = motion(Link);
+import { motion } from 'framer-motion';
 
 const Socials = () => {
   return (
-    <div className='flex items-center gap-x-4 text-xl text-accent'>
-      <MotionLink
+    <div className='flex items-center gap-x-2 text-xl text-accent'>
+      <motion.a
         href='https://github.com/Digitl-Alchemyst'
-        className='transition-all duration-300 hover:text-accent2'
+        target='_blank'
+        rel='noopener noreferrer'
+        aria-label='GitHub'
+        className='p-2 transition-all duration-300 hover:text-accent2'
         whileHover={{ y: -2 }}
       >
         <RiGithubLine />
-      </MotionLink>
-      <MotionLink
+      </motion.a>
+      <motion.a
         href='https://www.linkedin.com/in/steven-watkins-02105b155/'
-        className='transition-all duration-300 hover:text-accent2'
+        target='_blank'
+        rel='noopener noreferrer'
+        aria-label='LinkedIn'
+        className='p-2 transition-all duration-300 hover:text-accent2'
         whileHover={{ y: -2 }}
       >
         <RiLinkedinLine />
-      </MotionLink>
-      <MotionLink
+      </motion.a>
+      <motion.a
         href='https://twitter.com/DigitlAlchemyst'
-        className='transition-all duration-300 hover:text-accent2'
+        target='_blank'
+        rel='noopener noreferrer'
+        aria-label='Twitter'
+        className='p-2 transition-all duration-300 hover:text-accent2'
         whileHover={{ y: -2 }}
       >
         <RiTwitterLine />
-      </MotionLink>
-      <MotionLink
+      </motion.a>
+      <motion.a
         href='https://www.youtube.com/@digitalalchemyst'
-        className='transition-all duration-300 hover:text-accent2'
+        target='_blank'
+        rel='noopener noreferrer'
+        aria-label='YouTube'
+        className='p-2 transition-all duration-300 hover:text-accent2'
         whileHover={{ y: -2 }}
       >
         <RiYoutubeLine />
-      </MotionLink>
-      <MotionLink
+      </motion.a>
+      <motion.a
         href='https://www.instagram.com/digital_alchemyst/'
-        className='transition-all duration-300 hover:text-accent2'
+        target='_blank'
+        rel='noopener noreferrer'
+        aria-label='Instagram'
+        className='p-2 transition-all duration-300 hover:text-accent2'
         whileHover={{ y: -2 }}
       >
         <RiInstagramLine />
-      </MotionLink>
-      <MotionLink
+      </motion.a>
+      <motion.a
         href='https://www.facebook.com/DigitalAlchemyst'
-        className='transition-all duration-300 hover:text-accent2'
+        target='_blank'
+        rel='noopener noreferrer'
+        aria-label='Facebook'
+        className='p-2 transition-all duration-300 hover:text-accent2'
         whileHover={{ y: -2 }}
       >
         <RiFacebookLine />
-      </MotionLink>
+      </motion.a>
     </div>
   );
 };

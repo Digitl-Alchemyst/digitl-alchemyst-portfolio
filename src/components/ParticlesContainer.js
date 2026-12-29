@@ -1,14 +1,18 @@
 import { Particles } from 'react-tsparticles';
 import { loadFull } from 'tsparticles';
 import React, { useCallback } from 'react';
+import useReducedMotion from '@/hooks/useReducedMotion';
 
 const ParticlesContainer = () => {
+  const reduceMotion = useReducedMotion();
   // Initialize Particles
   const particlesInit = useCallback(async (engine) => {
     await loadFull(engine);
   }, []);
 
   const particlesLoaded = useCallback(async () => {}, []);
+
+  if (reduceMotion) return null;
 
   return (
     <Particles
@@ -17,7 +21,7 @@ const ParticlesContainer = () => {
       init={particlesInit}
       loaded={particlesLoaded}
       options={{
-        fullScreen: { enable: true },
+        fullScreen: { enable: true, zIndex: 0 },
         background: {
           color: {
             value: '',
