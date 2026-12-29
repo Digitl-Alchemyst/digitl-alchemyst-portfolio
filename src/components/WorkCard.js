@@ -5,15 +5,27 @@ import Reveal from '@/c/Reveal';
 import TechList from '@/c/TechList';
 
 const WorkCard = ({ item, large = false }) => {
-  const { award, cta, description, github, img, logo, tag, tech, title, url } =
-    item;
+  const {
+    alt,
+    award,
+    cta,
+    description,
+    github,
+    how,
+    img,
+    logo,
+    tag,
+    tech,
+    title,
+    url,
+  } = item;
 
   return (
     <Reveal className='flex flex-col overflow-hidden rounded-xl border border-white/10 bg-primary/80 transition-colors duration-300 hover:border-accent/60'>
       {img && (
         <Image
           src={img}
-          alt={`Screenshot of ${title}`}
+          alt={alt || `Screenshot of ${title}`}
           width={1280}
           height={800}
           sizes={
@@ -50,6 +62,12 @@ const WorkCard = ({ item, large = false }) => {
           <div className='text-sm font-semibold text-amber-300'>{award}</div>
         )}
         <p className='!leading-relaxed'>{description}</p>
+        {how && (
+          <p className='!leading-relaxed'>
+            <span className='font-semibold text-white'>How it works:</span>{' '}
+            {how}
+          </p>
+        )}
         <TechList items={tech} />
         {(url || github) && (
           <div className='mt-auto flex flex-wrap items-center gap-5 pt-2'>

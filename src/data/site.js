@@ -12,18 +12,57 @@ export const contact = {
   resume: '/Steven-Watkins-Resume.pdf',
 };
 
-export const flagship = {
-  title: 'UnTelevised Media',
-  tag: 'Flagship',
-  img: '/projects/untelevisedmedia.png',
-  description:
-    'An independent news platform I build and run end to end: the public news site, the newsroom CMS and editorial portal behind it, and the live streaming side. It has grown through three generations, from WordPress to a MERN stack to Next.js and Sanity.',
-  tech: ['Next.js 16', 'React 19', 'Sanity', 'Supabase', 'Clerk', 'Stripe'],
-  links: [
-    { label: 'Read UnTelevised Media', url: 'https://untelevised.media' },
-    { label: 'Watch UnTelevised Live', url: 'https://untelevised.live' },
-  ],
-};
+// The UnTelevised family. The first entry is the lead card.
+export const flagships = [
+  {
+    title: 'UnTelevised Media',
+    tag: 'Flagship',
+    img: '/work/untelevised-media-home.webp',
+    alt: 'UnTelevised Media home page with breaking alerts and the lead story',
+    description:
+      'An independent news platform I build and run end to end. Read reporting by topic, follow breaking alerts and fact checks, or browse music and lyrics.',
+    how: 'Stories are edited in a Sanity newsroom CMS and published through Next.js. Contributors pitch, file and track earnings in their own portal, and Stripe handles memberships.',
+    tech: ['Next.js 16', 'React 19', 'Sanity', 'Supabase', 'Clerk', 'Stripe'],
+    url: 'https://untelevised.media',
+    cta: 'Read UnTelevised Media',
+  },
+  {
+    title: 'UnTelevised Live',
+    tag: 'Live streaming',
+    img: '/work/untelevised-live-home.webp',
+    alt: 'UnTelevised Live home page showing its off-air screen',
+    description:
+      'Live streams from YouTube, Twitch, TikTok, Facebook and more in one place, with live chat beside them. Anyone can submit a stream.',
+    how: 'When a broadcast is on, moderators feature one stream or build a wall of several at once. Between broadcasts the player shows an off-air screen.',
+    tech: ['Next.js 16', 'TypeScript', 'HLS.js', 'WebSocket', 'Cloudflare'],
+    url: 'https://untelevised.live',
+    cta: 'Open UnTelevised Live',
+  },
+  {
+    title: 'Resistance Radio',
+    tag: 'Internet radio',
+    img: '/work/resistance-radio-home.webp',
+    alt: 'Resistance Radio home page with the live player and recently played tracks',
+    description:
+      'A music station in the browser. Press play to listen, see what is on now and what just played, and check the show schedule.',
+    how: 'AzuraCast runs the station and its playlists. The custom player refreshes track details every 15 seconds and reconnects if the stream drops.',
+    tech: ['Next.js 15', 'TypeScript', 'AzuraCast', 'Web Audio API'],
+    url: 'https://radio.untelevised.live',
+    cta: 'Listen to the radio',
+  },
+  {
+    title: 'Hurriya Publications',
+    tag: 'Book imprint, built into UnTelevised Media',
+    img: '/work/hurriya-publications-home.webp',
+    alt: 'Hurriya Publications bookstore page with its featured book',
+    description:
+      'The UnTelevised Media imprint and its bookstore. Browse by genre, save a wishlist, leave reviews and buy books or tip the author.',
+    how: 'Titles are managed in the same CMS as the news site. Stripe takes payment and collects a shipping address for print orders, and digital editions go to a download vault.',
+    tech: ['Next.js 16', 'Sanity', 'Supabase', 'Stripe'],
+    url: 'https://untelevised.media/bookstore',
+    cta: 'Visit the bookstore',
+  },
+];
 
 export const primaryBusinesses = [
   {
