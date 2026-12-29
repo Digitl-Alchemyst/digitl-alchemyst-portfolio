@@ -12,25 +12,27 @@ const LiIcon = ({ reference }) => {
   });
 
   return (
-    <figure
-      aria-hidden='true'
-      className='absolute left-0 top-0 h-10 w-10 stroke-accent2 md:left-2 md:h-14 md:w-14'
-    >
-      <svg className='h-full w-full -rotate-90' viewBox='0 0 60 60'>
+    <figure aria-hidden='true' className='absolute left-0 stroke-accent2'>
+      <svg className='-rotate-90' width='75' height='75' viewBox='0 0 100 100'>
         <circle
-          cx='30'
-          cy='30'
+          cx='75'
+          cy='50'
           r='25'
           className='fill-slate-700 stroke-slate-100/70 stroke-1'
         />
         <motion.circle
-          cx='30'
-          cy='30'
+          cx='75'
+          cy='50'
           r='20'
           style={{ pathLength: reduceMotion ? 1 : scrollYProgress }}
           className='fill-slate-700 stroke-[6px]'
         />
-        <circle cx='30' cy='30' r='10' className='fill-slate-200 stroke-0' />
+        <circle
+          cx='75'
+          cy='50'
+          r='10'
+          className='animate-pulse fill-slate-200 stroke-0'
+        />
       </svg>
     </figure>
   );

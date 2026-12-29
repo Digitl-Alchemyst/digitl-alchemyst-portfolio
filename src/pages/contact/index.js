@@ -1,37 +1,20 @@
 import React, { useRef, useState } from 'react';
+import Head from 'next/head';
+import Link from 'next/link';
+import { motion } from 'framer-motion';
 import { sendForm } from '@emailjs/browser';
 import {
+  BsArrowRight,
   BsFillChatLeftTextFill,
   BsSignal,
   BsTelephoneFill,
 } from 'react-icons/bs';
 import { ImEnvelop } from 'react-icons/im';
 import { TbBrandLinktree } from 'react-icons/tb';
-import PageShell from '@/c/PageShell';
+import { slideIn } from '#/variants';
+import Layout from '@/c/Layout';
 import Socials from '@/c/Socials';
 import { contact } from '@/data/site';
-
-const methods = [
-  { href: `mailto:${contact.email}`, label: contact.email, Icon: ImEnvelop },
-  {
-    href: contact.phoneHref,
-    label: `Call ${contact.phone}`,
-    Icon: BsTelephoneFill,
-  },
-  { href: contact.smsHref, label: 'Send a text', Icon: BsFillChatLeftTextFill },
-  {
-    href: 'https://signal.group/#CjQKIFmG5VRvMOLW8RsrO9Fo5C9nrJCfxV9TMKkW9qaexiVxEhBgwsiG6RorUJenFSjbISHI',
-    label: 'Join me on Signal',
-    Icon: BsSignal,
-  },
-  { href: contact.linkTree, label: 'All my links', Icon: TbBrandLinktree },
-];
-
-const fields = [
-  { name: 'name', label: 'Name', type: 'text', autoComplete: 'name' },
-  { name: 'email', label: 'Email', type: 'email', autoComplete: 'email' },
-  { name: 'subject', label: 'What do you need?', type: 'text' },
-];
 
 const Contact = () => {
   const form = useRef();
@@ -55,86 +38,157 @@ const Contact = () => {
   };
 
   return (
-    <PageShell
-      title='Contact'
-      heading={
-        <>
-          Let&apos;s <span className='text-accent'>build it</span>
-        </>
-      }
-      intro='Tell me about your business, app or idea. A few sentences is plenty to start.'
-    >
-      <div className='grid gap-14 lg:grid-cols-2'>
-        <form ref={form} onSubmit={sendEmail} className='flex flex-col gap-5'>
-          {fields.map((field) => (
-            <label key={field.name} htmlFor={field.name} className='block'>
-              <span className='mb-2 block text-sm text-white/80'>
-                {field.label}
-              </span>
-              <input
-                id={field.name}
-                name={field.name}
-                type={field.type}
-                autoComplete={field.autoComplete}
-                required
-                className='input !normal-case'
-              />
-            </label>
-          ))}
-          <label htmlFor='message' className='block'>
-            <span className='mb-2 block text-sm text-white/80'>Message</span>
-            <textarea
-              id='message'
-              name='message'
-              required
-              className='textarea !normal-case'
-            />
-          </label>
-          <button
-            type='submit'
-            disabled={status === 'sending'}
-            className='self-start rounded-lg bg-accent px-8 py-4 font-semibold text-dark transition-colors duration-300 hover:bg-accent2 disabled:opacity-60'
-          >
-            {status === 'sending' ? 'Sending...' : 'Send message'}
-          </button>
-          <div role='status'>
-            {status === 'sent' && (
-              <p className='text-accent2'>Thanks, your message was sent.</p>
-            )}
-            {status === 'error' && (
-              <p className='text-amber-300'>
-                That didn&apos;t send. Please email {contact.email} or call{' '}
-                {contact.phone}.
-              </p>
-            )}
-          </div>
-        </form>
+    <>
+      <Head>
+        <title key='page-title'>Contact | Steven Watkins</title>
+      </Head>
+      <main className='relative min-h-screen'>
+        <Layout className='!pb-36 !pt-30 xl:!pb-10 xl:!pr-26'>
+          <div className='mx-auto w-full max-w-7xl xl:pl-8'>
+            {/* Text */}
+            <motion.h1
+              variants={slideIn('up', 0.2)}
+              initial='hidden'
+              animate='show'
+              className='h1 mb-12 text-center'
+            >
+              Let&apos;s <span className='text-accent'>connect</span>
+            </motion.h1>
+            <div className='flex flex-col items-center gap-y-10 xl:flex-row xl:items-start xl:gap-x-16'>
+              {/* Info & Buttons */}
+              <motion.div
+                className='flex w-full flex-1 flex-col items-start gap-y-4'
+                variants={slideIn('up', 0.4)}
+                initial='hidden'
+                animate='show'
+              >
+                <h2 className='text-2xl font-bold'>
+                  My <span className='text-accent2'>Contact</span> Info
+                </h2>
+                <p>
+                  I am always open to discuss new projects, creative ideas,
+                  collaborations or other opportunities. Please feel free to
+                  reach out to me through your preferred mode of communication.
+                </p>
+                <div className='flex items-center space-x-4'>
+                  <TbBrandLinktree className='h-8 w-8 shrink-0 text-accent' />
+                  <Link
+                    href={contact.linkTree}
+                    target='_blank'
+                    className='font-semibold underline hover:text-accent'
+                  >
+                    <span className='text-accent2'>Visit my Link Tree</span> for
+                    a full scope of my projects
+                  </Link>
+                </div>
+                <div className='flex items-center space-x-4'>
+                  <ImEnvelop className='h-8 w-8 shrink-0 text-accent' />
+                  <a
+                    href={`mailto:${contact.email}`}
+                    className='text-sm hover:text-accent2 sm:text-base'
+                  >
+                    DigitalAlchemistStudios@gmail.com
+                  </a>
+                </div>
+                <div className='flex items-center space-x-4'>
+                  <BsTelephoneFill className='h-8 w-8 shrink-0 text-accent' />
+                  <a href={contact.phoneHref} className='hover:text-accent2'>
+                    {contact.phone}
+                  </a>
+                </div>
+                <div className='mb-4 flex items-center gap-x-6 text-lg'>
+                  <a href={contact.smsHref} aria-label='Send me a text'>
+                    <BsFillChatLeftTextFill className='h-7 w-7 text-accent hover:text-accent2' />
+                  </a>
+                  <a
+                    href='https://signal.group/#CjQKIFmG5VRvMOLW8RsrO9Fo5C9nrJCfxV9TMKkW9qaexiVxEhBgwsiG6RorUJenFSjbISHI'
+                    target='_blank'
+                    rel='noopener noreferrer'
+                    aria-label='Join me on Signal'
+                  >
+                    <BsSignal className='h-7 w-7 text-accent hover:text-accent2' />
+                  </a>
+                </div>
+                <Socials />
+              </motion.div>
 
-        <div>
-          <h2 className='h2'>Reach me directly</h2>
-          <ul className='mb-8'>
-            {methods.map(({ Icon, href, label }) => (
-              <li key={label}>
-                <a
-                  href={href}
-                  {...(href.startsWith('http')
-                    ? { target: '_blank', rel: 'noopener noreferrer' }
-                    : {})}
-                  className='flex items-center gap-4 break-all py-3 text-white hover:text-accent2'
-                >
-                  <Icon
-                    className='h-6 w-6 shrink-0 text-accent'
-                    aria-hidden='true'
+              {/* Form  */}
+              <motion.form
+                onSubmit={sendEmail}
+                ref={form}
+                className='flex w-full flex-1 flex-col gap-y-4'
+                variants={slideIn('up', 0.4)}
+                initial='hidden'
+                animate='show'
+              >
+                {/* Group */}
+                <div className='flex gap-x-6'>
+                  <input
+                    type='text'
+                    name='name'
+                    placeholder='Name'
+                    aria-label='Name'
+                    autoComplete='name'
+                    required
+                    className='input'
                   />
-                  {label}
-                </a>
-              </li>
-            ))}
-          </ul>
-          <Socials />
-        </div>
-      </div>
-    </PageShell>
+                  <input
+                    type='email'
+                    name='email'
+                    placeholder='Email'
+                    aria-label='Email'
+                    autoComplete='email'
+                    required
+                    className='input !normal-case'
+                  />
+                </div>
+                <input
+                  type='text'
+                  name='subject'
+                  placeholder='Subject'
+                  aria-label='Subject'
+                  required
+                  className='input !normal-case'
+                />
+                <textarea
+                  name='message'
+                  placeholder='Message'
+                  aria-label='Message'
+                  required
+                  className='textarea !normal-case'
+                />
+                <button
+                  type='submit'
+                  disabled={status === 'sending'}
+                  className='btn group relative flex w-[170px] items-center justify-center overflow-hidden rounded-xl border border-accent px-8 transition-all duration-300 hover:border-accent2 disabled:opacity-60'
+                >
+                  <span className='transition-all duration-500 group-hover:-translate-x-[120%] group-hover:opacity-0'>
+                    {status === 'sending' ? 'Sending...' : "Let's Talk"}
+                  </span>
+                  <BsArrowRight
+                    aria-hidden='true'
+                    className='absolute translate-x-[120%] text-[22px] opacity-0 transition-all delay-75 duration-500 group-hover:translate-x-0 group-hover:opacity-100'
+                  />
+                </button>
+                <div role='status'>
+                  {status === 'sent' && (
+                    <p className='text-accent2'>
+                      Thanks, your message was sent.
+                    </p>
+                  )}
+                  {status === 'error' && (
+                    <p className='text-amber-300'>
+                      That didn&apos;t send. Please email {contact.email} or
+                      call {contact.phone}.
+                    </p>
+                  )}
+                </div>
+              </motion.form>
+            </div>
+          </div>
+        </Layout>
+      </main>
+    </>
   );
 };
 

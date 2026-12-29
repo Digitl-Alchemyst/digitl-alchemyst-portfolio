@@ -1,38 +1,59 @@
 import PageShell from '@/c/PageShell';
-import Section from '@/c/Section';
-import Flagship from '@/c/Flagship';
-import WorkCard from '@/c/WorkCard';
-import ContactBanner from '@/c/ContactBanner';
-import { clientWork, otherBusinesses, primaryBusinesses } from '@/data/site';
+import ShowcaseCard from '@/c/ShowcaseCard';
+import ConnectRow from '@/c/ConnectRow';
+import {
+  clientWork,
+  flagships,
+  otherBusinesses,
+  primaryBusinesses,
+} from '@/data/site';
+
+const [lead, ...family] = flagships;
 
 const Work = () => {
   return (
     <PageShell
       title='Businesses & client work'
-      heading='Businesses and client work'
-      intro='Real companies running on sites I designed and built.'
+      heading='Businesses & Client Work'
+      intro='Real companies running on sites I designed and built, starting with UnTelevised Media, my flagship.'
     >
-      <Section title='Flagship'>
-        <Flagship />
-      </Section>
-      <Section title='Businesses'>
+      <section>
+        <h2 className='h2 text-center'>
+          The <span className='text-accent2'>UnTelevised</span> family
+        </h2>
+        <ShowcaseCard item={lead} wide />
+        <div className='mt-8 grid gap-8 lg:grid-cols-3'>
+          {family.map((item) => (
+            <ShowcaseCard key={item.title} item={item} />
+          ))}
+        </div>
+      </section>
+      <section className='mt-20'>
+        <h2 className='h2 text-center'>
+          <span className='text-accent2'>Businesses</span> I built for
+        </h2>
         <div className='grid gap-8 lg:grid-cols-2'>
           {primaryBusinesses.map((item) => (
-            <WorkCard key={item.title} item={item} large />
-          ))}
-          {otherBusinesses.map((item) => (
-            <WorkCard key={item.title} item={item} />
+            <ShowcaseCard key={item.title} item={item} />
           ))}
         </div>
-      </Section>
-      <Section title='Client work'>
+        {otherBusinesses.map((item) => (
+          <div key={item.title} className='mt-8'>
+            <ShowcaseCard item={item} wide />
+          </div>
+        ))}
+      </section>
+      <section className='mt-20'>
+        <h2 className='h2 text-center'>
+          Client <span className='text-accent2'>work</span>
+        </h2>
         <div className='grid items-start gap-8 lg:grid-cols-3'>
           {clientWork.map((item) => (
-            <WorkCard key={item.title} item={item} />
+            <ShowcaseCard key={item.title} item={item} />
           ))}
         </div>
-      </Section>
-      <ContactBanner />
+      </section>
+      <ConnectRow />
     </PageShell>
   );
 };

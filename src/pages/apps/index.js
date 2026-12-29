@@ -1,36 +1,31 @@
 import PageShell from '@/c/PageShell';
-import Section from '@/c/Section';
-import WorkCard from '@/c/WorkCard';
-import ContactBanner from '@/c/ContactBanner';
+import ShowcaseCard from '@/c/ShowcaseCard';
+import ConnectRow from '@/c/ConnectRow';
 import { addons, liveApps, upcomingApps } from '@/data/site';
 
 const Apps = () => {
   return (
     <PageShell
       title='Live apps & WoW addons'
-      heading='Live apps'
+      heading='Live Apps'
       intro='Products I designed, built and launched. Each one opens the real thing.'
     >
-      <section className='mb-20 grid gap-8 md:grid-cols-2 lg:grid-cols-3'>
-        {liveApps.map((item) => (
-          <WorkCard key={item.title} item={item} />
+      <div className='grid gap-8 md:grid-cols-2 lg:grid-cols-3'>
+        {[...liveApps, ...upcomingApps].map((item) => (
+          <ShowcaseCard key={item.title} item={item} />
         ))}
-        {upcomingApps.map((item) => (
-          <WorkCard key={item.title} item={item} />
-        ))}
-      </section>
-      <Section
-        id='addons'
-        title='World of Warcraft addons'
-        intro='Free addons for WoW Forever, published on CurseForge.'
-      >
+      </div>
+      <section id='addons' className='mt-20 scroll-mt-28'>
+        <h2 className='h2 text-center'>
+          World of Warcraft <span className='text-accent2'>addons</span>
+        </h2>
         <div className='grid items-start gap-8 lg:grid-cols-2'>
           {addons.map((item) => (
-            <WorkCard key={item.title} item={item} large />
+            <ShowcaseCard key={item.title} item={item} />
           ))}
         </div>
-      </Section>
-      <ContactBanner />
+      </section>
+      <ConnectRow />
     </PageShell>
   );
 };

@@ -8,7 +8,7 @@ const Bulb = () => {
         width={260}
         height={200}
         alt=''
-        className='fixed -bottom-12 -left-26 z-10 w-[200px] rotate-12 animate-pulse mix-blend-color-dodge duration-75 xl:w-[260px]'
+        className='pointer-events-none fixed -bottom-12 -left-26 z-10 w-[200px] rotate-12 animate-pulse mix-blend-color-dodge duration-75 xl:w-[260px]'
       />
     </div>
   );
