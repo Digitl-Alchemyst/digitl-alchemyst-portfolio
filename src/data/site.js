@@ -153,8 +153,7 @@ export const upcomingApps = [
     description:
       'A family history app for exploring your tree as landscape, portrait, fan and descendant charts, with a what-if view that passes surnames down the maternal line.',
     tech: ['Next.js', 'React', 'Supabase'],
-    // TODO: set to the Roots marketing site once its address is settled.
-    url: null,
+    url: 'https://roots-tree.vercel.app',
   },
 ];
 
