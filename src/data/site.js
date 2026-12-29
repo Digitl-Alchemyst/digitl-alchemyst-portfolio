@@ -104,28 +104,47 @@ export const clientWork = [
   {
     title: 'The Ex-Bankers Toolkit',
     tag: 'Finance',
-    img: '/work/exbanker.webp',
+    img: '/work/exbanker-purchase-calculator.webp',
+    alt: 'Purchase calculator in The Ex-Bankers Toolkit with sample numbers',
+    moreShots: [
+      {
+        src: '/work/exbanker-refinance-calculator.webp',
+        alt: 'Refinance calculator with sample numbers',
+      },
+      {
+        src: '/work/exbanker-dti-calculator.webp',
+        alt: 'Debt-to-income calculator with sample numbers',
+      },
+    ],
     description:
       'Purchase, refinance and debt-to-income calculators plus a personal finance blog, written by a former mortgage banker.',
     tech: ['Next.js', 'TypeScript', 'Sanity'],
-    url: 'https://ex-banker.vercel.app',
-    cta: 'Try the calculators',
+    note: 'This client project is no longer active. The site is up as a demo only.',
+    url: 'https://ex-banker.vercel.app/calculators/purchase/',
+    cta: 'View the demo',
   },
   {
     title: 'ResellFlips',
     tag: 'E-commerce',
+    img: '/work/resellflips-home.webp',
     description:
       'Storefront and content site for liquidation and returns boxes aimed at resellers, with scheduled content publishing.',
     tech: ['React', 'Vite', 'Supabase'],
-    url: null,
+    note: 'This client project is no longer active. The site is up as a demo only.',
+    url: 'https://resellflips-demo.vercel.app',
+    cta: 'View the demo',
   },
   {
     title: 'Daily Cup of AI',
     tag: 'Publishing',
+    img: '/work/daily-cup-of-ai-newsletter.webp',
+    alt: 'Newsletter page of Daily Cup of AI',
     description:
       'AI news blog and newsletter with category pages and a custom editorial CMS.',
     tech: ['Next.js', 'TypeScript', 'Sanity'],
-    url: null,
+    note: 'This client project is no longer active. The site is up as a demo only.',
+    url: 'https://daily-cup-of-ai-demo.vercel.app/newsletter/',
+    cta: 'View the demo',
   },
 ];
 

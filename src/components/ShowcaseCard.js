@@ -8,9 +8,10 @@ const linkStyle =
 
 // Inner-page card: the purple service panel with the project slider's image,
 // hover gradient and icon links. `wide` puts the image beside the text.
+// `moreShots` adds small extra screenshots, `note` a line about the project's status.
 const ShowcaseCard = ({ item, wide = false }) => {
   const { alt, award, cta, description, github, how, img, logo } = item;
-  const { tag, tech, title, url } = item;
+  const { moreShots, note, tag, tech, title, url } = item;
 
   return (
     <Reveal
@@ -33,6 +34,21 @@ const ShowcaseCard = ({ item, wide = false }) => {
             className='aspect-[16/10] w-full object-cover object-top'
           />
           <div className='absolute inset-0 bg-gradient-to-l from-transparent via-accent to-accent2 opacity-0 transition-all duration-700 group-hover:opacity-30' />
+        </div>
+      )}
+      {moreShots && (
+        <div className='-mt-3 grid grid-cols-2 gap-3'>
+          {moreShots.map((shot) => (
+            <Image
+              key={shot.src}
+              src={shot.src}
+              alt={shot.alt}
+              width={1600}
+              height={1000}
+              sizes='(min-width: 960px) 200px, 50vw'
+              className='aspect-[16/10] w-full rounded-md object-cover object-top'
+            />
+          ))}
         </div>
       )}
       <div className='flex flex-1 flex-col gap-3'>
@@ -62,6 +78,7 @@ const ShowcaseCard = ({ item, wide = false }) => {
           </p>
         )}
         <div className='text-xs text-sky-300'>{tech.join(' / ')}</div>
+        {note && <p className='text-xs italic !leading-normal'>{note}</p>}
         <div className='mt-auto flex flex-wrap gap-x-6'>
           {url && (
             <a
