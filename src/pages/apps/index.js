@@ -8,7 +8,7 @@ const Apps = () => {
     <PageShell
       title='Live apps & WoW addons'
       heading='Live Apps'
-      intro='Products I designed, built and launched. Each one opens the real thing.'
+      intro='Products I designed and built. Launched apps open the real thing, and the ones marked as coming are on the way.'
     >
       <div className='grid gap-8 md:grid-cols-2 lg:grid-cols-3'>
         {[...liveApps, ...upcomingApps].map((item) => (

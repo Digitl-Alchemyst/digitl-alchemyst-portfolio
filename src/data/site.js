@@ -211,6 +211,24 @@ export const upcomingApps = [
     tech: ['Next.js', 'React', 'Supabase'],
     url: 'https://roots-tree.vercel.app',
   },
+  {
+    title: 'QuickMenu',
+    tag: 'Coming soon',
+    img: '/work/quickmenu.webp',
+    description:
+      'Restaurant menus that owners create online and customers open by scanning a QR code.',
+    tech: ['Next.js', 'Supabase'],
+    url: 'https://quick-menu.vercel.app',
+    cta: 'Take an early look',
+  },
+  {
+    title: 'Sync Station',
+    tag: 'Coming soon',
+    description:
+      'Capture, share and set up development environments. A desktop app scans the tools and settings on one machine so they can be matched on another.',
+    tech: ['Next.js', 'Electron', 'Supabase'],
+    url: null,
+  },
 ];
 
 export const addons = [
@@ -243,12 +261,6 @@ const yt = (id) => `https://www.youtube.com/watch?v=${id}`;
 
 // Demos and learning projects. A missing `demo` means the old demo is offline.
 export const projects = [
-  {
-    title: 'QuickMenu',
-    description: 'QR-code menus for restaurants (in development)',
-    img: '/work/quickmenu.webp',
-    demo: 'https://quick-menu.vercel.app',
-  },
   {
     title: 'Vagablog',
     description: 'Travel blog written by an AI',
