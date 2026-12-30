@@ -222,6 +222,80 @@ export const clientWork = [
   },
 ];
 
+// Client work for game, hobby and comic shops. The screenshots show the stores
+// as they are today, which may not be how I left them.
+const storeNote =
+  'The screenshot shows the store today. It may have changed since my work.';
+
+export const gameStores = [
+  {
+    title: 'Trinity Hobby',
+    slug: 'trinity-hobby',
+    tag: 'Hobby shop in Canada',
+    img: '/shots/trinity-hobby-home.webp',
+    description:
+      'Redesigned the Shopify store so it is easier to shop, tested changes with A/B tests and made it work well on phones.',
+    tech: ['Shopify', 'UI/UX design', 'A/B testing'],
+    note: storeNote,
+    url: 'https://trinityhobby.com',
+    cta: 'Visit Trinity Hobby',
+  },
+  {
+    title: 'Third Eye Comics',
+    slug: 'third-eye-comics',
+    tag: 'Comics, games & toys',
+    img: '/shots/third-eye-comics-home.webp',
+    description:
+      'Designed and launched a custom WordPress site with a WooCommerce store, and advised on getting more sales from it.',
+    tech: ['WordPress', 'WooCommerce', 'SEO'],
+    note: storeNote,
+    url: 'https://thirdeyecomics.com',
+    cta: 'Visit Third Eye Comics',
+  },
+  {
+    title: 'Star City Games',
+    slug: 'star-city-games',
+    tag: 'Trading card games',
+    img: '/shots/star-city-games-home.webp',
+    description:
+      'Led the move from Shopify to BigCommerce, customized the theme and ran targeted marketing campaigns.',
+    tech: ['BigCommerce', 'Shopify', 'Digital marketing'],
+    note: storeNote,
+    url: 'https://starcitygames.com',
+    cta: 'Visit Star City Games',
+  },
+  {
+    title: 'Gamers Guild AZ',
+    slug: 'gamers-guild-az',
+    tag: 'Board games, miniatures & cards',
+    description:
+      'Developed and tuned the Shopify store, with a customized theme, better search rankings and automated email campaigns.',
+    tech: ['Shopify', 'SEO', 'Email marketing'],
+    url: 'https://www.gamersguildusa.com',
+    cta: 'Visit Gamers Guild',
+  },
+  {
+    title: 'El-Rey Comics',
+    slug: 'el-rey-comics',
+    tag: 'Comic shop',
+    description:
+      'Built and maintained the Shopify store, managed its product listings and planned the content that brought people in.',
+    tech: ['Shopify', 'Content marketing', 'SEO'],
+    note: 'The store has since moved to a new site.',
+    url: null,
+  },
+  {
+    title: 'Fable Hobby',
+    slug: 'fable-hobby',
+    tag: 'Hobby & card shop',
+    description:
+      'Designed and launched a responsive Shopify store, connected its inventory and grew its community on social media.',
+    tech: ['Shopify', 'Inventory management', 'Social media'],
+    note: 'The store is offline right now.',
+    url: null,
+  },
+];
+
 export const liveApps = [
   {
     title: 'AccessVault',

@@ -256,6 +256,7 @@ const stores = [
     position: 'Shopify Developer & SEO Specialist',
     company: 'Gamers Guild AZ',
     companyLink: 'https://gamersguildaz.com/',
+    slug: 'gamers-guild-az',
     time: 'August 2023 - January 2024',
     location: 'Remote',
     duties: [
@@ -269,6 +270,7 @@ const stores = [
     position: 'Shopify Developer & UI/UX Designer',
     company: 'Trinity Hobby',
     companyLink: 'https://trinityhobby.com/',
+    slug: 'trinity-hobby',
     time: 'April 2022 - February 2023',
     location: 'Remote',
     duties: [
@@ -281,7 +283,8 @@ const stores = [
   {
     position: 'Shopify Developer & Content Manager',
     company: 'El-Rey Comics',
-    companyLink: 'https://www.elreycomics.com/',
+    companyLink: '',
+    slug: 'el-rey-comics',
     time: 'Winter 2021',
     location: 'Remote',
     duties: [
@@ -294,6 +297,7 @@ const stores = [
     position: 'WordPress Developer & E-Commerce Consultant',
     company: 'Third Eye Comics',
     companyLink: 'https://thirdeyecomics.com/',
+    slug: 'third-eye-comics',
     time: 'Summer 2021',
     location: 'Remote',
     duties: [
@@ -320,6 +324,7 @@ const stores = [
     position: 'BigCommerce Developer & Digital Marketing Specialist',
     company: 'Star City Games',
     companyLink: 'https://starcitygames.com/',
+    slug: 'star-city-games',
     location: 'Remote',
     duties: [
       'Led the move from Shopify to BigCommerce, improving site efficiency by 20%',
@@ -331,6 +336,7 @@ const stores = [
     position: 'E-Commerce Developer & Social Media Strategist',
     company: 'Fable Hobby',
     companyLink: '',
+    slug: 'fable-hobby',
     location: 'Remote',
     duties: [
       'Designed and launched a responsive Shopify store, increasing mobile sales by 35%',

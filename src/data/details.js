@@ -397,6 +397,89 @@ const details = {
     ],
     phones: [['daily-cup-of-ai-phone', 'Home page on a phone']],
   },
+  'trinity-hobby': {
+    status:
+      'Client work, April 2022 to February 2023. The screenshot shows the store today, which may have changed since.',
+    overview: [
+      'Trinity Hobby is a Canadian hobby shop. I redesigned its Shopify store to be more intuitive.',
+    ],
+    built: [
+      'Redesigned the store, raising customer satisfaction by 30%',
+      'Made it fully responsive, increasing mobile traffic by 25%',
+      'Ran A/B tests to improve conversion rates',
+      'Connected third-party apps to streamline operations',
+    ],
+    builtTitle: 'What I did',
+  },
+  'third-eye-comics': {
+    status:
+      'Client work, summer 2021. The screenshot shows the store today, which may have changed since.',
+    overview: [
+      'Third Eye Comics sells comics, graphic novels, toys and games. I designed and launched its WordPress site and store.',
+    ],
+    built: [
+      'Custom WordPress site with a WooCommerce store',
+      'SEO work that increased site traffic by 35%',
+      'A content system that simplified product updates and promotions',
+      'Advice on store performance and sales',
+    ],
+    builtTitle: 'What I did',
+  },
+  'star-city-games': {
+    status:
+      'Client work. The screenshot shows the store today, which may have changed since.',
+    overview: [
+      'Star City Games sells trading cards and supplies. I led its move from Shopify to BigCommerce.',
+    ],
+    built: [
+      'Moved the store from Shopify to BigCommerce, improving site efficiency by 20%',
+      'Ran targeted campaigns that improved conversion rates by 18%',
+      'Customized the BigCommerce theme to match the brand',
+      'Used customer data to refine the marketing',
+    ],
+    builtTitle: 'What I did',
+  },
+  'gamers-guild-az': {
+    status:
+      'Client work, August 2023 to January 2024. The store now runs as Gamers Guild USA.',
+    overview: [
+      'Gamers Guild AZ sells board games, miniatures and trading cards. I worked on the Shopify store, its search rankings and its email marketing.',
+    ],
+    built: [
+      'Developed and tuned the store, raising sales by 25%',
+      'Improved SEO, increasing organic traffic by 40%',
+      'Customized the theme to match the brand and load faster',
+      'Automated email campaigns that raised customer retention by 15%',
+    ],
+    builtTitle: 'What I did',
+  },
+  'el-rey-comics': {
+    status:
+      'Client work, winter 2021. The store has since moved to a new site.',
+    overview: [
+      'El-Rey Comics needed an online store that could grow. I built it on Shopify and looked after the products and content.',
+    ],
+    built: [
+      'Built and maintained the Shopify store',
+      'Managed product listings, increasing online sales by 20%',
+      'Planned content marketing to bring in traffic',
+      'Set the store up for search engines',
+    ],
+    builtTitle: 'What I did',
+  },
+  'fable-hobby': {
+    status: 'Client work. The store is offline right now.',
+    overview: [
+      'Fable Hobby sells hobby products and cards. I designed and launched its Shopify store and ran its social media.',
+    ],
+    built: [
+      'Launched a responsive store, increasing mobile sales by 35%',
+      'Grew community engagement by 50% on social media',
+      'Connected inventory management to streamline order fulfillment',
+      'Improved site speed and SEO, with a 30% rise in search rankings',
+    ],
+    builtTitle: 'What I did',
+  },
   accessvault: {
     status: 'Live.',
     overview: [

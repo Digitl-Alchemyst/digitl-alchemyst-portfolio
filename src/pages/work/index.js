@@ -4,6 +4,7 @@ import ConnectRow from '@/c/ConnectRow';
 import {
   clientWork,
   flagships,
+  gameStores,
   networkClients,
   otherBusinesses,
   primaryBusinesses,
@@ -61,6 +62,17 @@ const Work = () => {
         </h2>
         <div className='grid gap-8 lg:grid-cols-2'>
           {clientWork.map((item) => (
+            <ShowcaseCard key={item.title} item={item} />
+          ))}
+        </div>
+        <h3
+          id='stores'
+          className='mb-6 mt-14 scroll-mt-28 text-center text-2xl font-bold'
+        >
+          Game & comic stores
+        </h3>
+        <div className='grid gap-8 md:grid-cols-2 lg:grid-cols-3'>
+          {gameStores.map((item) => (
             <ShowcaseCard key={item.title} item={item} />
           ))}
         </div>

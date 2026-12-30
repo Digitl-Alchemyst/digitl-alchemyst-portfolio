@@ -64,6 +64,7 @@ const Shot = ({ shot, title, phone = false }) => (
 
 const ProjectPage = ({ project }) => {
   const { alt, award, built, cta, description, download, features } = project;
+  const { builtTitle = 'How I built it' } = project;
   const { github, group, hero, how, logo, note, overview, phones } = project;
   const { related, setup, shots, shotsNote, status, tag, tech } = project;
   const { title, url, videos } = project;
@@ -186,7 +187,7 @@ const ProjectPage = ({ project }) => {
           </Block>
         )}
         {built && (
-          <Block title={download ? 'Also included' : 'How I built it'}>
+          <Block title={download ? 'Also included' : builtTitle}>
             <CheckList items={built} />
           </Block>
         )}
