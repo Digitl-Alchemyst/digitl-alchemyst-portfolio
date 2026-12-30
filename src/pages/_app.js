@@ -59,6 +59,7 @@ const App = ({ Component, pageProps }) => {
           href='/favicon-16x16.png'
         />
         <meta
+          key='description'
           name='description'
           content='Steven Watkins (Digitl Alchemyst) builds websites, apps and AI tools for businesses. See live products, client work and World of Warcraft addons.'
         />

@@ -12,12 +12,17 @@ export const contact = {
   resume: '/Steven-Watkins-Resume.pdf',
 };
 
+// Every item below has a `slug`: its own page is at /projects/<slug>, with the
+// long text, videos and extra screenshots kept in details.js.
+export const projectPath = (slug) => `/projects/${slug}/`;
+
 // The UnTelevised family. The first entry is the lead card.
 export const flagships = [
   {
     title: 'UnTelevised Media',
+    slug: 'untelevised-media',
     tag: 'Flagship',
-    img: '/work/untelevised-media-home.webp',
+    img: '/shots/untelevised-media-home.webp',
     alt: 'UnTelevised Media home page with breaking alerts and the lead story',
     description:
       'An independent news platform I build and run end to end. Read reporting by topic, follow breaking alerts and fact checks, or browse music and lyrics.',
@@ -28,8 +33,9 @@ export const flagships = [
   },
   {
     title: 'UnTelevised Live',
+    slug: 'untelevised-live',
     tag: 'Live streaming',
-    img: '/work/untelevised-live-home.webp',
+    img: '/shots/untelevised-live-home.webp',
     alt: 'UnTelevised Live home page showing its off-air screen',
     description:
       'Live streams from YouTube, Twitch, TikTok, Facebook and more in one place, with live chat beside them. Anyone can submit a stream.',
@@ -40,8 +46,9 @@ export const flagships = [
   },
   {
     title: 'Resistance Radio',
+    slug: 'resistance-radio',
     tag: 'Internet radio',
-    img: '/work/resistance-radio-home.webp',
+    img: '/shots/resistance-radio-home.webp',
     alt: 'Resistance Radio home page with the live player and recently played tracks',
     description:
       'A music station in the browser. Press play to listen, see what is on now and what just played, and check the show schedule.',
@@ -52,8 +59,9 @@ export const flagships = [
   },
   {
     title: 'Hurriya Publications',
+    slug: 'hurriya-publications',
     tag: 'Book imprint, built into UnTelevised Media',
-    img: '/work/hurriya-publications-home.webp',
+    img: '/shots/hurriya-publications-bookstore.webp',
     alt: 'Hurriya Publications bookstore page with its featured book',
     description:
       'The UnTelevised Media imprint and its bookstore. Browse by genre, save a wishlist, leave reviews and buy books or tip the author.',
@@ -62,13 +70,53 @@ export const flagships = [
     url: 'https://untelevised.media/bookstore',
     cta: 'Visit the bookstore',
   },
+  {
+    title: 'Tyler',
+    slug: 'tyler',
+    tag: 'AI newsroom agent',
+    img: '/shots/tyler-author.webp',
+    alt: "Tyler Durden's author page, labelled as an AI editorial and research agent",
+    description:
+      'The AI political analyst on the UnTelevised Media team. Tyler watches beats, digs into stories, checks facts and writes under its own clearly labelled byline.',
+    how: 'Tyler runs as an autonomous agent with a skill for each newsroom job. Finished pieces go into the CMS as drafts, and a human editor approves them before they publish.',
+    tech: ['OpenClaw', 'AI agents', 'Qdrant', 'Sanity'],
+    url: 'https://untelevised.media/author/tyler-durden/',
+    cta: 'Read Tyler’s work',
+  },
+];
+
+// Sites built for organizations in the UnTelevised network.
+export const networkClients = [
+  {
+    title: 'San Patricios',
+    slug: 'san-patricios',
+    tag: 'Community organization',
+    img: '/shots/san-patricios-home.webp',
+    description:
+      'Public site and private member platform for a community organization: its history and programs, donations by cause, and an application to join.',
+    tech: ['Next.js 16', 'React 19', 'Convex', 'Stripe'],
+    url: 'https://sanpatricios.org',
+    cta: 'Visit San Patricios',
+  },
+  {
+    title: 'Global Intifada',
+    slug: 'global-intifada',
+    tag: 'Campaign tracker',
+    img: '/shots/global-intifada-categories.webp',
+    description:
+      'A tracker for Palestine solidarity campaigns: flotillas, marches, encampments, email and phone actions, and vetted places to donate.',
+    tech: ['Next.js 15', 'TypeScript', 'Sanity', 'Sentry'],
+    url: 'https://www.globalintifada.org',
+    cta: 'Visit Global Intifada',
+  },
 ];
 
 export const primaryBusinesses = [
   {
     title: 'Decima Tech Solutions',
+    slug: 'decima-tech',
     tag: 'Low voltage & IT infrastructure',
-    img: '/work/decima.webp',
+    img: '/shots/decima-tech-home.webp',
     description:
       'Networking, security systems and audio-visual installs for businesses and homes across the Southeast. I designed the brand and built the site, including services, a project gallery, a blog and estimate requests.',
     tech: ['Next.js', 'TypeScript', 'Sanity', 'Tailwind CSS'],
@@ -77,8 +125,9 @@ export const primaryBusinesses = [
   },
   {
     title: 'Steven Watkins Photography',
+    slug: 'sw-photography',
     tag: 'Landscape photography & photojournalism',
-    img: '/work/swphoto.webp',
+    img: '/shots/sw-photography-home.webp',
     description:
       'My photography business: galleries, a blog and an online shop on one custom site, managed from its own CMS.',
     tech: ['Next.js 15', 'TypeScript', 'Sanity', 'Clerk'],
@@ -90,8 +139,9 @@ export const primaryBusinesses = [
 export const otherBusinesses = [
   {
     title: 'Axynite Solutions',
+    slug: 'axynite',
     tag: 'AI automation & consulting',
-    img: '/work/axynite.webp',
+    img: '/shots/axynite-home.webp',
     description:
       'Marketing and booking platform for an AI automation consultancy, with case studies, a blog and a consultation flow.',
     tech: ['Next.js 16', 'Sanity', 'Clerk', 'Stripe'],
@@ -102,7 +152,19 @@ export const otherBusinesses = [
 
 export const clientWork = [
   {
+    title: 'All Run',
+    slug: 'all-run',
+    tag: 'Website & mobile app',
+    img: '/shots/all-run-home.webp',
+    alt: 'All Run app: home, events and runs screens with sample data',
+    description:
+      'A team app for cross country runners and coaches: log runs, plan practices and meets, chase team goals and climb the leaderboard.',
+    tech: ['React Native', 'Expo', 'Supabase', 'Strava'],
+    url: null,
+  },
+  {
     title: 'The Ex-Bankers Toolkit',
+    slug: 'ex-bankers-toolkit',
     tag: 'Finance',
     moreShots: [
       {
@@ -123,8 +185,9 @@ export const clientWork = [
   },
   {
     title: 'ResellFlips',
+    slug: 'resellflips',
     tag: 'E-commerce',
-    img: '/work/resellflips-home.webp',
+    img: '/shots/resellflips-home.webp',
     description:
       'Storefront and content site for liquidation and returns boxes aimed at resellers, with scheduled content publishing.',
     tech: ['React', 'Vite', 'Supabase'],
@@ -134,8 +197,9 @@ export const clientWork = [
   },
   {
     title: 'Daily Cup of AI',
+    slug: 'daily-cup-of-ai',
     tag: 'Publishing',
-    img: '/work/daily-cup-of-ai-newsletter.webp',
+    img: '/shots/daily-cup-of-ai-newsletter.webp',
     alt: 'Newsletter page of Daily Cup of AI',
     description:
       'AI news blog and newsletter with category pages and a custom editorial CMS.',
@@ -149,8 +213,9 @@ export const clientWork = [
 export const liveApps = [
   {
     title: 'AccessVault',
+    slug: 'accessvault',
     tag: 'Security',
-    img: '/work/accessvault.webp',
+    img: '/shots/accessvault-home.webp',
     description:
       'Password and account manager for businesses, built on post-quantum encryption (ML-KEM and ML-DSA) and a zero-knowledge design.',
     tech: ['React 19', 'Supabase', 'Vite', 'Playwright'],
@@ -159,9 +224,10 @@ export const liveApps = [
   },
   {
     title: 'DocuBot',
+    slug: 'docubot',
     tag: 'AI documents',
     award: '2nd place, PapaReact SaaS Challenge',
-    img: '/work/docubot.webp',
+    img: '/shots/docubot-home.webp',
     description:
       'Upload a PDF and ask it questions. Answers come from your own document using retrieval with re-ranking.',
     tech: ['Next.js', 'LangChain', 'Pinecone', 'Firebase', 'Stripe'],
@@ -170,9 +236,10 @@ export const liveApps = [
   },
   {
     title: 'ContentPilot',
+    slug: 'contentpilot',
     tag: 'AI content',
     award: '1st place, PapaReact AI Agent Challenge',
-    img: '/work/contentpilot.webp',
+    img: '/shots/contentpilot-home.webp',
     description:
       'An AI agent that turns a video into blog posts, social posts, titles, transcripts and thumbnails.',
     tech: ['Next.js', 'Convex', 'Clerk', 'AI SDK'],
@@ -181,9 +248,10 @@ export const liveApps = [
   },
   {
     title: 'Catch Lunch',
+    slug: 'catch-lunch',
     tag: 'Android app',
     award: '28th of 2,600+, notJustHackathon',
-    img: '/work/catchlunch.webp',
+    img: '/shots/catch-lunch-home.webp',
     description:
       'Group lunch without the email chain: vote on a restaurant, split the bill and share rides.',
     tech: ['React Native', 'Expo', 'Supabase'],
@@ -192,8 +260,9 @@ export const liveApps = [
   },
   {
     title: 'Bot Forge',
+    slug: 'bot-forge',
     tag: 'AI chatbots',
-    img: '/work/botforge.webp',
+    img: '/shots/bot-forge-home.webp',
     description:
       'Build a chatbot from your own knowledge base and embed it on any website with a single line of code. In beta.',
     tech: ['Next.js', 'OpenAI', 'Clerk', 'Stripe'],
@@ -205,6 +274,8 @@ export const liveApps = [
 export const upcomingApps = [
   {
     title: 'Roots',
+    slug: 'roots',
+    img: '/shots/roots-home.webp',
     tag: 'Coming March 13, 2027',
     description:
       'A family history app for exploring your tree as landscape, portrait, fan and descendant charts, with a what-if view that passes surnames down the maternal line.',
@@ -213,8 +284,9 @@ export const upcomingApps = [
   },
   {
     title: 'QuickMenu',
+    slug: 'quickmenu',
     tag: 'Coming soon',
-    img: '/work/quickmenu.webp',
+    img: '/shots/quickmenu-home.webp',
     description:
       'Restaurant menus that owners create online and customers open by scanning a QR code.',
     tech: ['Next.js', 'Supabase'],
@@ -223,6 +295,7 @@ export const upcomingApps = [
   },
   {
     title: 'Sync Station',
+    slug: 'sync-station',
     tag: 'Coming soon',
     description:
       'Capture, share and set up development environments. A desktop app scans the tools and settings on one machine so they can be matched on another.',
@@ -234,6 +307,7 @@ export const upcomingApps = [
 export const addons = [
   {
     title: 'Azeroth Atlas',
+    slug: 'azeroth-atlas',
     tag: 'Map & questing',
     img: '/addons/azeroth-atlas.webp',
     logo: '/addons/azeroth-atlas-logo.webp',
@@ -246,6 +320,7 @@ export const addons = [
   },
   {
     title: 'Looking for Group Forever',
+    slug: 'lfg-forever',
     tag: 'Group finder',
     description:
       'A filterable group browser: search by role, level and text, then invite or request to join from the list. Works with the minimap and Titan Panel.',
@@ -263,110 +338,202 @@ const yt = (id) => `https://www.youtube.com/watch?v=${id}`;
 export const projects = [
   {
     title: 'Vagablog',
+    slug: 'vagablog',
     description: 'Travel blog written by an AI',
-    img: '/projects/vagablog.webp',
+    img: '/shots/vagablog-home.webp',
     demo: 'https://vagablog.vercel.app',
   },
   {
     title: 'Checkmate',
+    slug: 'checkmate',
     description: 'AI-powered to-do list and planner',
-    img: '/projects/checkmate.webp',
+    img: '/shots/checkmate-home.webp',
     demo: 'https://checkmate-ai.vercel.app',
-    yt: yt('L9NYGsUa5Gc'),
   },
   {
     title: 'Scoop Sustain',
+    slug: 'scoop-sustain',
     description: 'Crowdfunding for creators',
     img: '/projects/scoopsustain.webp',
-    demo: 'https://scoop-sustain.vercel.app',
   },
   {
     title: 'Wander Lodge',
+    slug: 'wander-lodge',
     description: 'Vacation rental marketplace',
-    img: '/projects/wanderlodge.webp',
+    img: '/shots/wander-lodge-home.webp',
     demo: 'https://wander-lodge.vercel.app',
     yt: yt('Ir8OFrlm4dc'),
   },
   {
     title: 'Regal Stream',
+    slug: 'regal-stream',
     description: 'AI movie recommendations',
-    img: '/projects/regalstream.webp',
+    img: '/shots/regal-stream-rows.webp',
     demo: 'https://regal-stream.vercel.app',
     github: gh('regal-stream'),
   },
   {
     title: 'Travel Pass',
+    slug: 'travel-pass',
     description: 'Travel booking search',
-    img: '/projects/travelpass.webp',
+    img: '/shots/travel-pass-home.webp',
     demo: 'https://travel-pass-beige.vercel.app',
     github: gh('travel-pass'),
     yt: yt('ZtPs9kD9ExY'),
   },
   {
     title: 'Dashy',
+    slug: 'dashy',
     description: 'Admin dashboard with charts and calendars',
-    img: '/projects/dashy.webp',
+    img: '/shots/dashy-home.webp',
     demo: 'https://dashy-mauve-seven.vercel.app',
     github: gh('Dashy'),
   },
   {
     title: 'Google Shopping',
+    slug: 'google-shopping',
     description: 'Shopping search clone',
-    img: '/projects/googleshop.webp',
+    img: '/shots/google-shopping-home.webp',
     demo: 'https://google-shopping.vercel.app',
     github: gh('google-shopping'),
-    yt: yt('L9NYGsUa5Gc&t=51s'),
+    yt: yt('L9NYGsUa5Gc'),
   },
   {
     title: "Men's Wearhouse",
+    slug: 'mens-wearhouse',
     description: 'Storefront clone',
-    img: '/projects/menswearhouse1.webp',
+    img: '/shots/mens-wearhouse-home.webp',
     demo: 'https://mens-wearhouse.vercel.app',
     github: gh('mens-wearhouse'),
   },
   {
     title: 'Gypsy v1',
+    slug: 'gypsy-v1',
     description: 'ChatGPT clone, my first JavaScript project',
-    img: '/projects/gypsyv1.webp',
+    img: '/shots/gypsy-v1-home.webp',
     demo: 'https://gypsy-client.vercel.app',
     github: gh('Gypsy-v1.1'),
   },
   {
     title: 'Cloud Stash',
+    slug: 'cloud-stash',
     description: 'Cloud file storage',
     img: '/projects/cloudstash.webp',
     github: gh('cloud-stash'),
   },
   {
     title: 'Gypsy',
+    slug: 'gypsy',
     description: 'ChatGPT clone, rebuilt in Next.js',
     img: '/projects/gypsy.webp',
     github: gh('gypsy'),
   },
   {
     title: 'Town Square',
+    slug: 'town-square',
     description: 'Social network clone',
     img: '/projects/townsquare.webp',
     github: gh('town-square'),
   },
   {
     title: 'Project Indigo',
+    slug: 'project-indigo',
     description: 'MERN admin dashboard',
     img: '/projects/indigo.webp',
     github: gh('Project-Indigo'),
   },
   {
     title: 'Dynamo',
+    slug: 'dynamo',
     description: 'React admin dashboard',
-    img: '/projects/dynamo.webp',
+    img: '/shots/dynamo-home.webp',
+    demo: 'https://dynamo-nine.vercel.app',
     github: gh('Dynamo'),
     yt: yt('nbFMtd9wqmQ'),
   },
   {
     title: 'API PretEnd Point',
+    slug: 'api-pretend-point',
     description: 'Mock API server for front-end work',
     img: '/projects/apipretend.webp',
     github: gh('API-PretEnd-Point'),
+  },
+];
+
+const zip = (repo, branch) => `${gh(repo)}/archive/refs/heads/${branch}.zip`;
+
+// Free starters. `download` is GitHub's zip of the default branch; `demo` is
+// the front page, for the ones that are hosted.
+export const boilerplates = [
+  {
+    title: 'Next-Alchemy 15',
+    slug: 'next-alchemy-15',
+    tag: 'Next.js 15 starter',
+    img: '/shots/next-alchemy-15-home.webp',
+    description:
+      'My newest starter: Next.js 15, React 19, shadcn/ui, a Sanity studio, custom Tailwind effects, testing and error tracking.',
+    tech: ['Next.js 15', 'React 19', 'TypeScript', 'Sanity', 'Sentry'],
+    github: gh('next-alchemy-15.0'),
+    download: zip('next-alchemy-15.0', 'main'),
+  },
+  {
+    title: 'Next-Alchemy 14.2',
+    slug: 'next-alchemy-14-2',
+    tag: 'Next.js 14 starter',
+    img: '/shots/next-alchemy-14-2-home.webp',
+    description:
+      'The starter behind Bot Forge and ContentPilot, with shadcn/ui, dark mode, tests, and commit checks ready to go.',
+    tech: ['Next.js 14', 'TypeScript', 'shadcn/ui', 'Jest'],
+    demo: 'https://next-alchemy-14-2.vercel.app',
+    github: gh('next-alchemy-14.2'),
+    download: zip('next-alchemy-14.2', 'master'),
+  },
+  {
+    title: 'Automation Stack',
+    slug: 'automation-stack',
+    tag: 'Self-hosted AI automation',
+    img: '/shots/automation-stack-home.webp',
+    alt: 'Private Cloud Automation Stack video cover with the n8n, Flowise, Qdrant, Prometheus and Grafana logos',
+    description:
+      'Run your own AI automation server: n8n, Flowise and Qdrant with monitoring and automatic HTTPS, started with one Docker command.',
+    tech: ['Docker', 'n8n', 'Flowise', 'Qdrant', 'Grafana'],
+    github: gh('Automation-Stack'),
+    download: zip('Automation-Stack', 'main'),
+    yt: yt('MaWEt5zYx2c&t=637s'),
+    ytLabel: 'Tutorial',
+  },
+  {
+    title: 'Next-Alchemy 14.1',
+    slug: 'next-alchemy-14-1',
+    tag: 'Next.js 14 starter',
+    img: '/shots/next-alchemy-14-1-home.webp',
+    description:
+      'A lighter Next.js 14 base with TypeScript, Tailwind CSS, linting and formatting set up.',
+    tech: ['Next.js 14', 'TypeScript', 'Tailwind CSS'],
+    github: gh('next-alchemy-14.1'),
+    download: zip('next-alchemy-14.1', 'main'),
+  },
+  {
+    title: 'Next 13.5 Alchemy Base',
+    slug: 'next-alchemy-13-5',
+    tag: 'Next.js 13 starter',
+    img: '/shots/next-alchemy-13-5-home.webp',
+    description:
+      'A Next.js 13.5 App Router base with Jest, React Testing Library, Husky and lint-staged.',
+    tech: ['Next.js 13.5', 'TypeScript', 'Jest', 'Husky'],
+    github: gh('next-13.5-alchemy-base'),
+    download: zip('next-13.5-alchemy-base', 'master'),
+  },
+  {
+    title: 'Next 13.4 Alchemy Boilerplate',
+    slug: 'next-alchemy-13-4',
+    tag: 'Next.js 13 starter',
+    img: '/shots/next-alchemy-13-4-home.webp',
+    description:
+      'Where the series began: a Next.js 13.4 starter with a header, search bar and tests.',
+    tech: ['Next.js 13.4', 'TypeScript', 'Jest', 'Tailwind CSS'],
+    github: gh('next-13.4-alchemy-boilerplate'),
+    download: zip('next-13.4-alchemy-boilerplate', 'master'),
   },
 ];
 

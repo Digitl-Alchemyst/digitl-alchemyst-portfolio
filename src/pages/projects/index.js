@@ -1,59 +1,44 @@
-import Image from 'next/image';
-import { BsYoutube } from 'react-icons/bs';
-import { HiArrowTopRightOnSquare } from 'react-icons/hi2';
-import { RiGithubLine } from 'react-icons/ri';
 import PlainShell from '@/c/PlainShell';
-import Reveal from '@/c/Reveal';
+import ProjectCard from '@/c/ProjectCard';
 import ContactBanner from '@/c/ContactBanner';
-import { projects } from '@/data/site';
+import { boilerplates, projects } from '@/data/site';
 
-const links = [
-  { key: 'demo', label: 'Demo', Icon: HiArrowTopRightOnSquare },
-  { key: 'yt', label: 'Video', Icon: BsYoutube },
-  { key: 'github', label: 'Code', Icon: RiGithubLine },
-];
+const grid = 'mb-20 grid gap-8 sm:grid-cols-2 lg:grid-cols-3';
 
 const Projects = () => {
   return (
     <PlainShell
       title='Portfolio projects'
       heading='Portfolio projects'
-      intro='Demos, clones and experiments where I learned and tested ideas. My launched products are under Live apps.'
+      intro='Demos, clones and experiments where I learned and tested ideas. Open any of them for the full story. My launched products are under Live apps.'
     >
-      <div className='mb-20 grid gap-8 sm:grid-cols-2 lg:grid-cols-3'>
+      <a
+        href='#boilerplates'
+        className='-mt-8 mb-10 inline-block py-3 font-semibold text-accent hover:text-accent2'
+      >
+        Jump to the free boilerplates
+      </a>
+      <div className={grid}>
         {projects.map((project) => (
-          <Reveal key={project.title} className='flex flex-col'>
-            <Image
-              src={project.img}
-              alt={`Screenshot of ${project.title}`}
-              width={500}
-              height={300}
-              sizes='(min-width: 960px) 380px, 100vw'
-              className='aspect-[5/3] w-full rounded-lg object-cover object-top'
-            />
-            <h2 className='mt-4 text-lg font-semibold text-white'>
-              {project.title}
-            </h2>
-            <p className='!leading-relaxed'>{project.description}</p>
-            <div className='flex gap-5'>
-              {links
-                .filter(({ key }) => project[key])
-                .map(({ key, label, Icon }) => (
-                  <a
-                    key={key}
-                    href={project[key]}
-                    target='_blank'
-                    rel='noopener noreferrer'
-                    aria-label={`${project.title}: ${label}`}
-                    className='inline-flex items-center gap-2 py-3 text-accent hover:text-accent2'
-                  >
-                    <Icon aria-hidden='true' /> {label}
-                  </a>
-                ))}
-            </div>
-          </Reveal>
+          <ProjectCard key={project.slug} project={project} />
         ))}
       </div>
+      <section id='boilerplates' className='scroll-mt-28'>
+        <h2 className='h2 !mb-4'>Free boilerplates</h2>
+        <p className='mb-10 max-w-3xl text-base md:text-lg'>
+          The starters I build from, free to download and use. The Automation
+          Stack comes with a video tutorial.
+        </p>
+        <div className={grid}>
+          {boilerplates.map((project) => (
+            <ProjectCard
+              key={project.slug}
+              project={project}
+              demoLabel='Front page'
+            />
+          ))}
+        </div>
+      </section>
       <ContactBanner />
     </PlainShell>
   );

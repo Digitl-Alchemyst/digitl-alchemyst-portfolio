@@ -4,6 +4,7 @@ import ConnectRow from '@/c/ConnectRow';
 import {
   clientWork,
   flagships,
+  networkClients,
   otherBusinesses,
   primaryBusinesses,
 } from '@/data/site';
@@ -22,8 +23,19 @@ const Work = () => {
           The <span className='text-accent2'>UnTelevised</span> family
         </h2>
         <ShowcaseCard item={lead} wide />
-        <div className='mt-8 grid gap-8 lg:grid-cols-3'>
+        <div className='mt-8 grid gap-8 lg:grid-cols-2'>
           {family.map((item) => (
+            <ShowcaseCard key={item.title} item={item} />
+          ))}
+        </div>
+      </section>
+      <section className='mt-20'>
+        <h2 className='h2 text-center'>
+          Clients in the <span className='text-accent2'>UnTelevised</span>{' '}
+          network
+        </h2>
+        <div className='grid gap-8 lg:grid-cols-2'>
+          {networkClients.map((item) => (
             <ShowcaseCard key={item.title} item={item} />
           ))}
         </div>
@@ -47,7 +59,7 @@ const Work = () => {
         <h2 className='h2 text-center'>
           Client <span className='text-accent2'>work</span>
         </h2>
-        <div className='grid items-start gap-8 lg:grid-cols-3'>
+        <div className='grid gap-8 lg:grid-cols-2'>
           {clientWork.map((item) => (
             <ShowcaseCard key={item.title} item={item} />
           ))}
