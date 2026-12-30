@@ -218,6 +218,7 @@ export const clientWork = [
       'An AI writing tool with free and paid plans. I set up the payments and backend services for the client.',
     tech: ['Next.js', 'Stripe', 'Firebase', 'Google Gemini'],
     url: 'https://inspiregem.vercel.app',
+    cta: 'Visit InspireGem',
   },
 ];
 
