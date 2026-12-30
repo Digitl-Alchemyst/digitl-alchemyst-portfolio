@@ -57,20 +57,36 @@ const AwardRows = () => (
     {awards.map((award) => (
       <div
         key={award.title}
-        className='mb-4 flex w-full flex-col gap-y-1 px-4 text-accent2'
+        className='mb-6 flex w-full flex-col px-4 text-accent2'
       >
-        <div className='flex items-center justify-between gap-x-4'>
+        <div className='mb-2 flex items-center justify-between gap-x-4'>
           <h3 className='text-lg font-semibold text-accent'>{award.title}</h3>
-          <div className='text-right text-sm font-medium'>{award.date}</div>
+          <div className='shrink-0 text-sm font-medium'>{award.date}</div>
         </div>
-        <div>
+        <div className='mb-1'>
           <span className='mr-2 font-medium'>Host:</span>
           {award.host}
         </div>
-        <div>
-          <span className='mr-2 font-medium'>Award:</span>
-          <span className='font-bold text-accent'>{award.place}</span>
+        <div className='mb-1'>
+          <span className='mr-2 font-medium'>Sponsors:</span>
+          {award.sponsors.join(', ')}
         </div>
+        <div className='mb-1'>
+          <span className='mr-2 font-medium'>Award:</span>
+          <span className='font-bold text-accent'>
+            {award.winner || award.place}
+          </span>
+        </div>
+        {award.prize && (
+          <div className='mb-1'>
+            <div className='mb-1 font-medium'>Prize:</div>
+            <ul className='ml-4 list-disc'>
+              {award.prize.split(', ').map((prize) => (
+                <li key={prize}>{prize}</li>
+              ))}
+            </ul>
+          </div>
+        )}
         <a
           href={award.url}
           target='_blank'
@@ -79,12 +95,6 @@ const AwardRows = () => (
         >
           {award.detail}
         </a>
-        {award.prize && (
-          <div>
-            <span className='mr-2 font-medium'>Prize:</span>
-            {award.prize}
-          </div>
-        )}
       </div>
     ))}
     <div className='w-full px-4 text-accent2'>

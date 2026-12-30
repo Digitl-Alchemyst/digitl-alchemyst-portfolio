@@ -396,8 +396,10 @@ export const services = [
 export const awards = [
   {
     place: '1st place',
+    winner: '🥇 1st Place Winner',
     title: '3-Day AI Agent SaaS Challenge',
     host: 'PapaReact',
+    sponsors: ['Clerk', 'Schematic', 'University of Code'],
     date: 'March 2025',
     detail:
       'Won with ContentPilot. Over 6,000 people entered and fewer than 250 finished.',
@@ -406,8 +408,10 @@ export const awards = [
   },
   {
     place: '2nd place',
+    winner: '🥈 2nd Place Winner',
     title: '3-Day Full Stack SaaS Challenge',
     host: 'PapaReact',
+    sponsors: ['Clerk', 'University of Code'],
     date: 'August 2024',
     detail: 'Won with DocuBot, against 4,000 contestants.',
     prize:
@@ -418,6 +422,7 @@ export const awards = [
     place: '28th of 2,600+',
     title: 'notJustHackathon',
     host: 'notJustDev',
+    sponsors: ['notJustDev'],
     date: 'December 2024',
     detail: 'Built Catch Lunch, my first mobile app, in a month.',
     url: 'https://www.catch-lunch.com',
