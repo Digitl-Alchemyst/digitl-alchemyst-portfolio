@@ -343,9 +343,9 @@ export const addons = [
     cta: 'Get it on CurseForge',
   },
   {
-    title: 'Chat Translator',
-    slug: 'chat-translator',
-    tag: 'Chat',
+    title: 'Habla Ingles Forever',
+    slug: 'habla-ingles-forever',
+    tag: 'Chat translator',
     description:
       'Shows Spanish chat in English under the original line, and sends what you type in Spanish when you switch it on.',
     tech: ['Lua', 'Python tooling'],

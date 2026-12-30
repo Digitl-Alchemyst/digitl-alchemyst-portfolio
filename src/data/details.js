@@ -659,23 +659,23 @@ const details = {
       'Leaves the game’s own group window alone, so Blizzard’s browser keeps working',
     ],
   },
-  'chat-translator': {
+  'habla-ingles-forever': {
     status: 'Coming soon to CurseForge.',
     overview: [
-      'Raids and dungeons go wrong when half the group can’t read the other half. Chat Translator puts the English under each Spanish line, and one button sends your own messages in Spanish.',
+      'Raids and dungeons go wrong when half the group can’t read the other half. Habla Ingles Forever puts the English under each Spanish line, and one button sends your own messages in Spanish.',
       'It gives you the gist, not perfect grammar. Everything runs inside the game, with no website or account behind it.',
     ],
     features: [
       'Reads party, raid, whisper, guild and channel chat',
       'EN > ES button you can drag anywhere, off until you click it',
-      'About 1,900 raid and group phrases, so callouts keep their meaning',
+      'Nearly 2,000 raid and group phrases, so callouts keep their meaning',
       'More than 26,000 English and 35,000 Spanish words',
       'Never sends Spanish to guild or public channels',
       'Try a line first with /ctr es or /ctr en',
     ],
     built: [
       'Written in Lua, with phrase lists and verb tables',
-      'Python tools that build and test the word lists',
+      'Word lists adapted from Wiktionary, built and tested with Python tools',
       'Splits long party and raid messages to fit the game’s limit',
     ],
   },
