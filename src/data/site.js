@@ -309,6 +309,7 @@ export const upcomingApps = [
     title: 'Sync Station',
     slug: 'sync-station',
     tag: 'Coming soon',
+    img: '/shots/sync-station-home.webp',
     description:
       'Capture, share and set up development environments. A desktop app scans the tools and settings on one machine so they can be matched on another.',
     tech: ['Next.js', 'Electron', 'Supabase'],

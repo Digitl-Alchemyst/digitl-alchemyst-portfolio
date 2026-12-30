@@ -607,6 +607,8 @@ const details = {
       'Web app in Next.js with Supabase',
       'A scanner for each platform behind one shared format',
     ],
+    shots: [['sync-station-features', 'What it manages']],
+    phones: [['sync-station-phone', 'The site on a phone']],
   },
   'azeroth-atlas': {
     status: 'Released on CurseForge.',
