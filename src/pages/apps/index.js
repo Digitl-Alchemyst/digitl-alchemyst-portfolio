@@ -3,6 +3,8 @@ import ShowcaseCard from '@/c/ShowcaseCard';
 import ConnectRow from '@/c/ConnectRow';
 import { addons, liveApps, upcomingApps } from '@/data/site';
 
+const [mainAddon, ...otherAddons] = addons;
+
 const Apps = () => {
   return (
     <PageShell
@@ -20,9 +22,13 @@ const Apps = () => {
           World of Warcraft <span className='text-accent2'>addons</span>
         </h2>
         <div className='grid items-start gap-8 lg:grid-cols-2'>
-          {addons.map((item) => (
-            <ShowcaseCard key={item.title} item={item} />
-          ))}
+          <ShowcaseCard item={mainAddon} />
+          {/* The others have no picture, so they stack beside the tall card */}
+          <div className='grid gap-8'>
+            {otherAddons.map((item) => (
+              <ShowcaseCard key={item.title} item={item} />
+            ))}
+          </div>
         </div>
       </section>
       <ConnectRow />

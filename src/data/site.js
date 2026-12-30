@@ -342,6 +342,16 @@ export const addons = [
     github: 'https://github.com/Digitl-Alchemyst/lfg-forever',
     cta: 'Get it on CurseForge',
   },
+  {
+    title: 'Chat Translator',
+    slug: 'chat-translator',
+    tag: 'Chat',
+    description:
+      'Shows Spanish chat in English under the original line, and sends what you type in Spanish when you switch it on.',
+    tech: ['Lua', 'Python tooling'],
+    note: 'Coming soon to CurseForge.',
+    url: null,
+  },
 ];
 
 const gh = (repo) => `https://github.com/Digitl-Alchemyst/${repo}`;
