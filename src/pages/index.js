@@ -1,24 +1,30 @@
-import Head from 'next/head';
+import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { fadeIn } from '#/variants';
-import ParticlesContainer from '@/c/ParticlesContainer';
 import Profile from '@/c/Profile';
 import Flagship from '@/c/Flagship';
 import WorkCard from '@/c/WorkCard';
 import Section from '@/c/Section';
+import Seo from '@/c/Seo';
 import Awards from '@/c/Awards';
 import ContactBanner from '@/c/ContactBanner';
+import { homeSchema } from '@/data/schema';
 import { addons, liveApps, primaryBusinesses, services } from '@/data/site';
+
+// Loaded after the page is readable: the particle code is large.
+const ParticlesContainer = dynamic(() => import('@/c/ParticlesContainer'), {
+  ssr: false,
+});
 
 const Home = () => {
   return (
     <>
-      <Head>
-        <title key='page-title'>
-          Steven Watkins | Websites, apps & AI by Digitl Alchemyst
-        </title>
-      </Head>
+      <Seo
+        fullTitle='Steven Watkins | Full-Stack Next.js Developer | Digitl Alchemyst'
+        description='Steven Watkins (Digitl Alchemyst) builds websites, apps and AI tools for businesses. See live products, client work and World of Warcraft addons.'
+        schema={homeSchema}
+      />
       <main className='relative !block'>
         <div className='translate-z-0 absolute inset-x-0 top-0 h-screen bg-none mix-blend-color-dodge xl:bg-explosion xl:bg-cover xl:bg-right xl:bg-no-repeat' />
         <ParticlesContainer />
@@ -27,9 +33,10 @@ const Home = () => {
           {/* Hero */}
           <div className='flex min-h-screen items-center justify-between gap-10 pt-28'>
             <motion.div
-              variants={fadeIn('up', 0.1)}
-              initial='hidden'
-              animate='show'
+              // Slides without fading, so the heading shows before scripts load
+              initial={{ y: 40 }}
+              animate={{ y: 0 }}
+              transition={{ duration: 0.6, delay: 0.1, ease: 'easeOut' }}
               className='relative z-10 max-w-2xl'
             >
               <h1 className='h1 !mb-6 text-white'>

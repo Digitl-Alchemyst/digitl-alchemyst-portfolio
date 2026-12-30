@@ -80,7 +80,7 @@ module.exports = {
         144: '36rem',
       },
       backgroundImage: {
-        explosion: 'url("/bg-explosion.png")',
+        explosion: 'url("/bg-explosion.webp")',
         alchemy: 'url("/bg-alchemy.png")',
         circles: 'url("/bg-circles.png")',
         circleStar: 'url("/circle-star.svg")',

@@ -5,22 +5,13 @@ import { AnimatePresence, MotionConfig, motion } from 'framer-motion';
 import Head from 'next/head';
 import Nav from '@/components/Nav';
 import Header from '@/components/Header';
-import { Sora, Montserrat, Poppins } from 'next/font/google';
+import Analytics from '@/components/Analytics';
+import { Montserrat } from 'next/font/google';
 
 // Font Configuration
-const sora = Sora({
-  subsets: ['latin'],
-  variable: '--font-sora',
-  weight: ['100', '200', '300', '400', '500', '600', '700', '800'],
-});
 const montserrat = Montserrat({
   subsets: ['latin'],
   variable: '--font-mont',
-  weight: ['100', '200', '300', '400', '500', '600', '700', '800'],
-});
-const poppins = Poppins({
-  subsets: ['latin'],
-  variable: '--font-poppins',
   weight: ['100', '200', '300', '400', '500', '600', '700', '800'],
 });
 
@@ -58,17 +49,11 @@ const App = ({ Component, pageProps }) => {
           sizes='16x16'
           href='/favicon-16x16.png'
         />
-        <meta
-          key='description'
-          name='description'
-          content='Steven Watkins (Digitl Alchemyst) builds websites, apps and AI tools for businesses. See live products, client work and World of Warcraft addons.'
-        />
-        <meta
-          property='og:title'
-          content='Digitl Alchemyst Steven Watkins'
-          key='title'
-        />
+        <link rel='manifest' href='/site.webmanifest' />
+        <meta name='theme-color' content='#05051c' />
       </Head>
+
+      <Analytics />
 
       {/* 'user' turns off movement for people who prefer reduced motion */}
       <MotionConfig reducedMotion='user'>

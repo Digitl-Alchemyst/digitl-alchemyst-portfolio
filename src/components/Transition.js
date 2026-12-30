@@ -1,19 +1,12 @@
 import { motion } from 'framer-motion';
 import useReducedMotion from '@/hooks/useReducedMotion';
 
+// Slides full-width panels with x only: animating width as well counts as
+// layout shift and hurts the page's Core Web Vitals.
 const transitionVariants = {
-  initial: {
-    x: '100%',
-    width: '100%',
-  },
-  animate: {
-    x: '0%',
-    width: '0%',
-  },
-  exit: {
-    x: ['0%', '100%'],
-    width: ['0%', '100%'],
-  },
+  initial: { x: '100%' },
+  animate: { x: '0%' },
+  exit: { x: ['0%', '100%'] },
 };
 
 const Transition = () => {

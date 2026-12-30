@@ -1,12 +1,18 @@
+import dynamic from 'next/dynamic';
 import PageShell from '@/c/PageShell';
 import WorkExperience from '@/c/Experience';
 import MoreProjects from '@/c/MoreProjects';
 import Education from '@/c/Education';
-import ParticlesContainer from '@/c/ParticlesContainer';
 import { LinkArrow } from '@/c/icons';
 import { moreProjects } from '@/data/projects';
 import { experience } from '@/data/resume';
+import { profileSchema } from '@/data/schema';
 import { contact } from '@/data/site';
+
+// Loaded after the page is readable: the particle code is large.
+const ParticlesContainer = dynamic(() => import('@/c/ParticlesContainer'), {
+  ssr: false,
+});
 
 const sections = [
   ...experience,
@@ -20,7 +26,12 @@ const Experience = ({ more }) => {
   return (
     <>
       <ParticlesContainer />
-      <PageShell title='Resume' heading='My Education & Work Experience'>
+      <PageShell
+        title='Resume: Full-Stack Developer & Architect'
+        description='Work history of Steven Watkins: solution architect and full-stack Next.js developer, core contributor to bolt.diy, and builder of AI, e-commerce and news platforms.'
+        schema={profileSchema}
+        heading='My Education & Work Experience'
+      >
         <div className='flex justify-center'>
           <a
             href={contact.resume}

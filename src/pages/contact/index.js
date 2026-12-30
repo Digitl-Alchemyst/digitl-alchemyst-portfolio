@@ -1,5 +1,4 @@
 import React, { useRef, useState } from 'react';
-import Head from 'next/head';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
 import { sendForm } from '@emailjs/browser';
@@ -12,7 +11,9 @@ import {
 import { ImEnvelop } from 'react-icons/im';
 import { TbBrandLinktree } from 'react-icons/tb';
 import { slideIn } from '#/variants';
+import { track } from '@/c/Analytics';
 import Layout from '@/c/Layout';
+import Seo from '@/c/Seo';
 import Socials from '@/c/Socials';
 import { contact } from '@/data/site';
 
@@ -32,16 +33,19 @@ const Contact = () => {
       );
       form.current.reset();
       setStatus('sent');
+      track('generate_lead', { method: 'contact_form' });
     } catch (error) {
       setStatus('error');
+      track('contact_form_error');
     }
   };
 
   return (
     <>
-      <Head>
-        <title key='page-title'>Contact | Steven Watkins</title>
-      </Head>
+      <Seo
+        title='Contact: Hire a Full-Stack Developer'
+        description='Start a project with Steven Watkins. Send a message, call, text or email about a website, app, AI tool or security test.'
+      />
       <main className='relative min-h-screen'>
         <Layout className='!pb-36 !pt-30 xl:!pb-10 xl:!pr-26'>
           <div className='mx-auto w-full max-w-7xl xl:pl-8'>

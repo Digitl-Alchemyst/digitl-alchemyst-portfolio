@@ -8,7 +8,8 @@ const [mainAddon, ...otherAddons] = addons;
 const Apps = () => {
   return (
     <PageShell
-      title='Live apps & WoW addons'
+      title='Live AI & SaaS Apps, WoW Addons'
+      description='Apps you can use today: AccessVault password manager, DocuBot AI document chat, ContentPilot, Bot Forge and Catch Lunch, plus World of Warcraft addons.'
       heading='Live Apps'
       intro='Products I designed and built. Launched apps open the real thing, and the ones marked as coming are on the way.'
     >

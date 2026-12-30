@@ -53,7 +53,7 @@ const Heading = ({ children }) => (
 const Creative = () => {
   return (
     <PlainShell
-      title='Creative portfolio'
+      title='Logo Design, Video & Photography Portfolio'
       description='Logos, interface design, video editing and photography by Steven Watkins.'
     >
       <Link

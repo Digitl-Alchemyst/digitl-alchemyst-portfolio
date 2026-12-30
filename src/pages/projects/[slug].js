@@ -14,6 +14,7 @@ import Reveal from '@/c/Reveal';
 import TechList from '@/c/TechList';
 import VideoCard from '@/c/VideoCard';
 import { getProject, projectSlugs } from '@/data/projects';
+import { projectSchema } from '@/data/schema';
 import { projectPath } from '@/data/site';
 
 const primary =
@@ -73,7 +74,13 @@ const ProjectPage = ({ project }) => {
   const showNote = note && !status;
 
   return (
-    <PlainShell title={title} description={description}>
+    <PlainShell
+      title={title}
+      description={description}
+      image={hero}
+      imageAlt={alt || `Screenshot of ${title}`}
+      schema={projectSchema(project)}
+    >
       <Link
         href={group.path}
         className='mb-6 inline-flex items-center gap-2 py-3 text-accent hover:text-accent2'

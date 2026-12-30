@@ -1,12 +1,20 @@
 import PageShell from '@/c/PageShell';
 import ServiceCard from '@/c/ServiceCard';
 import ConnectRow from '@/c/ConnectRow';
+import { servicesSchema } from '@/data/schema';
 import { leadService, serviceGroups } from '@/data/services';
+
+const schema = servicesSchema([
+  leadService,
+  ...serviceGroups.flatMap(({ services }) => services),
+]);
 
 const Services = () => {
   return (
     <PageShell
-      title='Services'
+      title='Web Development, AI & Security Services'
+      description='Hire a full-stack Next.js developer for websites, web and mobile apps, online stores, AI chatbots, automation, security testing, branding and video.'
+      schema={schema}
       heading='My Services'
       dimBulb
       intro='I can take a project from first idea to launch and keep it running afterward. Hire me for one piece or the whole thing. Most services link to work where I have done them.'

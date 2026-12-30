@@ -8,7 +8,8 @@ const grid = 'mb-20 grid gap-8 sm:grid-cols-2 lg:grid-cols-3';
 const Projects = () => {
   return (
     <PlainShell
-      title='Portfolio projects'
+      title='React & Next.js Projects, Free Starters'
+      description='Demos and experiments in React and Next.js with live links and source code, plus free Next.js boilerplates and a self-hosted AI automation stack to download.'
       heading='Portfolio projects'
       intro='Demos, clones and experiments where I learned and tested ideas. Open any of them for the full story. My launched products are under Live apps.'
     >

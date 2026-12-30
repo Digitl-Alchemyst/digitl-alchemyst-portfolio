@@ -1,18 +1,24 @@
-import Head from 'next/head';
 import { motion } from 'framer-motion';
 import { slideIn } from '#/variants';
 import Bulb from '@/c/Bulb';
 import Layout from '@/c/Layout';
+import Seo from '@/c/Seo';
 
 // Frame for the scrolling inner pages: glowing bulb, centered heading with the
 // blue dot, and the blue-grey intro box. `dimBulb` keeps the bulb faint on wide
 // screens too, for pages with a lot of text over it.
-const PageShell = ({ title, heading, intro, dimBulb, children }) => {
+const PageShell = ({
+  title,
+  description,
+  schema,
+  heading,
+  intro,
+  dimBulb,
+  children,
+}) => {
   return (
     <>
-      <Head>
-        <title key='page-title'>{`${title} | Steven Watkins`}</title>
-      </Head>
+      <Seo title={title} description={description} schema={schema} />
       <main className='relative min-h-screen'>
         {/* Dimmed on small screens, where it sits behind the text */}
         <div className={`opacity-30 ${dimBulb ? '' : 'xl:opacity-100'}`}>

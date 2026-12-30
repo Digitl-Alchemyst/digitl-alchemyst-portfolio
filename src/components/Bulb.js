@@ -4,7 +4,7 @@ const Bulb = () => {
   return (
     <div>
       <Image
-        src='/bulb.png'
+        src='/bulb.webp'
         width={260}
         height={200}
         alt=''

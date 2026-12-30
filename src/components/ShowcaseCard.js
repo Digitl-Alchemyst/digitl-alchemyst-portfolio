@@ -11,8 +11,9 @@ const linkStyle =
 
 // Inner-page card: the purple service panel with the project slider's image,
 // hover gradient and icon links. `wide` puts the image beside the text.
+// `priority` loads the image early, for the first card on a page.
 // `moreShots` adds small extra screenshots, `note` a line about the project's status.
-const ShowcaseCard = ({ item, wide = false }) => {
+const ShowcaseCard = ({ item, wide = false, priority = false }) => {
   const { alt, award, cta, description, github, how, img, logo } = item;
   const { moreShots, note, slug, tag, tech, title, url } = item;
   const details = projectPath(slug);
@@ -36,6 +37,7 @@ const ShowcaseCard = ({ item, wide = false }) => {
             alt={alt || `Screenshot of ${title}`}
             width={1600}
             height={1000}
+            priority={priority}
             sizes='(min-width: 960px) 600px, 100vw'
             className='aspect-[16/10] w-full object-cover object-top'
           />

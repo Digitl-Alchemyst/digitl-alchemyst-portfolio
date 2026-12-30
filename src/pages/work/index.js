@@ -15,7 +15,8 @@ const [lead, ...family] = flagships;
 const Work = () => {
   return (
     <PageShell
-      title='Businesses & client work'
+      title='Client Work: Websites, Stores & News Platforms'
+      description='Websites and online stores built for real companies: news platforms, contractors, and game and comic shops on Next.js, Shopify and WordPress.'
       heading='Businesses & Client Work'
       intro='Real companies running on sites I designed and built, starting with UnTelevised Media, my flagship.'
     >
@@ -23,7 +24,7 @@ const Work = () => {
         <h2 className='h2 text-center'>
           The <span className='text-accent2'>UnTelevised</span> family
         </h2>
-        <ShowcaseCard item={lead} wide />
+        <ShowcaseCard item={lead} wide priority />
         <div className='mt-8 grid gap-8 lg:grid-cols-2'>
           {family.map((item) => (
             <ShowcaseCard key={item.title} item={item} />

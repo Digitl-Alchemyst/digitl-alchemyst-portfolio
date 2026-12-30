@@ -1,4 +1,3 @@
-import Head from 'next/head';
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import CountUp from 'react-countup';
@@ -6,6 +5,7 @@ import { slideIn } from '#/variants';
 import useReducedMotion from '@/hooks/useReducedMotion';
 import Avatar from '@/c/Avatar';
 import Layout from '@/c/Layout';
+import Seo from '@/c/Seo';
 import SkillIcon from '@/c/SkillIcon';
 import { achievements, awards } from '@/data/site';
 import {
@@ -120,9 +120,10 @@ const Skills = () => {
   const reduceMotion = useReducedMotion();
   return (
     <>
-      <Head>
-        <title key='page-title'>Skills & awards | Steven Watkins</title>
-      </Head>
+      <Seo
+        title='Developer Skills & Awards'
+        description='Skills and awards of Steven Watkins: Next.js, React, TypeScript, Supabase, Sanity, AI agents and more, with 1st and 2nd place in PapaReact SaaS challenges.'
+      />
 
       <main className='relative min-h-screen'>
         <Layout className='!pb-36 !pt-30 xl:!pb-10 xl:!pr-26 xl:!pt-26'>
