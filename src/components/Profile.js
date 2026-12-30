@@ -3,7 +3,7 @@ import Image from 'next/image';
 const Profile = () => {
   return (
     <Image
-      src='/profile.png'
+      src='/profile.webp'
       alt=''
       width={537}
       height={478}

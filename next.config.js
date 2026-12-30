@@ -3,6 +3,9 @@ const nextConfig = {
   reactStrictMode: true,
   swcMinify: true,
   trailingSlash: true,
+  // Serve images as they are. Vercel's image resizing allowance ran out, which
+  // made every resized image fail on the live site.
+  images: { unoptimized: true },
   async redirects() {
     return [
       // Old resume link, still out in the wild
