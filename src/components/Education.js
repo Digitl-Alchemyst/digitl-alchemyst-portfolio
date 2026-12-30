@@ -3,7 +3,7 @@ import Timeline from '@/c/Timeline';
 
 const Education = () => {
   return (
-    <Timeline title='Education'>
+    <Timeline id='education' title='Education'>
       {education.map((school) => (
         <div key={school.type}>
           <h3 className='text-xl font-bold capitalize text-accent md:text-2xl'>
@@ -13,7 +13,7 @@ const Education = () => {
             {school.time} |{' '}
             <span className='text-base text-accent2'>{school.location}</span>
           </span>
-          <ul className='ml-4 mt-2 list-disc space-y-1 text-xs font-medium md:text-sm'>
+          <ul className='ml-4 mt-2 list-disc space-y-1 text-sm font-medium'>
             {school.info.map((item) => (
               <li key={item} className='pl-1'>
                 {item}

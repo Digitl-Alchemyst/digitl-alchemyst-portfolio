@@ -1,4 +1,5 @@
 import details from '@/data/details';
+import { experience, extraWork } from '@/data/resume';
 import {
   addons,
   boilerplates,
@@ -41,6 +42,31 @@ const shotSrc = (file) =>
   file.startsWith('/') ? `${file}.webp` : `/shots/${file}.webp`;
 const toShots = (list = []) =>
   list.map(([file, caption]) => ({ src: shotSrc(file), caption }));
+
+// Everything the resume's job entries don't already cover, for its compact
+// project list. The Men's Wearhouse demo is left out: it shares its name with
+// the job.
+const onResume = new Set([
+  'mens-wearhouse',
+  ...experience.flatMap(({ jobs }) => jobs.map(({ slug }) => slug)),
+]);
+
+export const moreProjects = groups
+  .map(({ name, items }) => ({
+    // The released apps are all job entries, which leaves the upcoming ones
+    name: name === 'Live apps' ? 'Upcoming apps' : name,
+    items: [
+      ...items
+        .filter(({ slug }) => !onResume.has(slug))
+        .map(({ slug, title, tag, description }) => ({
+          slug,
+          title,
+          description: tag || description,
+        })),
+      ...(name === 'Portfolio projects' ? extraWork : []),
+    ],
+  }))
+  .filter(({ items }) => items.length > 0);
 
 export const getProject = (slug) => {
   const group = groups.find(({ items }) => items.some((i) => i.slug === slug));

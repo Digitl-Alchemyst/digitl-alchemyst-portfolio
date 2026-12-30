@@ -27,7 +27,7 @@ const TimelineItem = ({ children }) => {
 
 // Vertical timeline whose line fills as the reader scrolls. The fill tracks the
 // middle of the screen, so it always lines up with the entry being read.
-const Timeline = ({ title, children }) => {
+const Timeline = ({ id, title, children }) => {
   const ref = useRef(null);
   const reduceMotion = useReducedMotion();
   const { scrollYProgress } = useScroll({
@@ -36,8 +36,8 @@ const Timeline = ({ title, children }) => {
   });
 
   return (
-    <section className='mt-28 w-full first-of-type:mt-8'>
-      <h2 className='mb-20 w-full text-center text-5xl font-bold md:mb-32 md:text-6xl'>
+    <section id={id} className='mt-28 w-full scroll-mt-28 first-of-type:mt-8'>
+      <h2 className='mb-12 w-full text-center text-4xl font-bold md:mb-20 md:text-6xl'>
         {title}
       </h2>
       <div ref={ref} className='relative mx-auto w-full md:w-[85%]'>
