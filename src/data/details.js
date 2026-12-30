@@ -360,6 +360,21 @@ const details = {
     ],
     phones: [['resellflips-phone', 'Home page on a phone']],
   },
+  inspiregem: {
+    status: 'Live. My part was the payments and backend services.',
+    overview: [
+      'InspireGem writes stories, articles and ideas with Google Gemini. People start on a free plan and upgrade when they need more.',
+      'The client built the app. I came in to set up the payments and the backend services behind it.',
+    ],
+    features: [
+      'Subscription checkout with Stripe',
+      'Account upgraded automatically once a payment clears',
+      'Free, Pro and Enterprise plans with monthly request limits',
+      'Accounts and usage stored in Firebase',
+    ],
+    shots: [['inspiregem-about', 'What the product offers']],
+    phones: [['inspiregem-phone', 'Home page on a phone']],
+  },
   'daily-cup-of-ai': {
     status: 'No longer active. The site is up as a demo only.',
     overview: [
@@ -567,6 +582,11 @@ const details = {
       'Next.js with Supabase',
       'Separate areas for owners and customers',
       'Interface and brand design',
+    ],
+    shots: [
+      ['quickmenu-features', 'Features'],
+      ['quickmenu-examples', 'Menu examples'],
+      ['quickmenu-pricing', 'Pricing'],
     ],
     phones: [['quickmenu-phone', 'The site on a phone']],
   },

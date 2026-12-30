@@ -209,6 +209,16 @@ export const clientWork = [
     url: 'https://daily-cup-of-ai-demo.vercel.app/newsletter/',
     cta: 'View the demo',
   },
+  {
+    title: 'InspireGem',
+    slug: 'inspiregem',
+    tag: 'Payments & backend',
+    img: '/shots/inspiregem-home.webp',
+    description:
+      'An AI writing tool with free and paid plans. I set up the payments and backend services for the client.',
+    tech: ['Next.js', 'Stripe', 'Firebase', 'Google Gemini'],
+    url: 'https://inspiregem.vercel.app',
+  },
 ];
 
 export const liveApps = [
@@ -291,7 +301,7 @@ export const upcomingApps = [
     description:
       'Restaurant menus that owners create online and customers open by scanning a QR code.',
     tech: ['Next.js', 'Supabase'],
-    url: 'https://quick-menu.vercel.app',
+    url: 'https://quickmenu-app.vercel.app',
     cta: 'Take an early look',
   },
   {
