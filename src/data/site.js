@@ -104,8 +104,6 @@ export const clientWork = [
   {
     title: 'The Ex-Bankers Toolkit',
     tag: 'Finance',
-    img: '/work/exbanker-purchase-calculator.webp',
-    alt: 'Purchase calculator in The Ex-Bankers Toolkit with sample numbers',
     moreShots: [
       {
         src: '/work/exbanker-refinance-calculator.webp',

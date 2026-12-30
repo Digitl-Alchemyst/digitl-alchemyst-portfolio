@@ -37,7 +37,7 @@ const ShowcaseCard = ({ item, wide = false }) => {
         </div>
       )}
       {moreShots && (
-        <div className='-mt-3 grid grid-cols-2 gap-3'>
+        <div className={`grid grid-cols-2 gap-3 ${img ? '-mt-3' : ''}`}>
           {moreShots.map((shot) => (
             <Image
               key={shot.src}
