@@ -156,10 +156,11 @@ export const clientWork = [
     slug: 'all-run',
     tag: 'Website & mobile app',
     img: '/shots/all-run-home.webp',
-    alt: 'All Run app: home, events and runs screens with sample data',
+    alt: 'All Run on four phones: home, events, a team goal and a run, with sample data',
     description:
       'A team app for cross country runners and coaches: log runs, plan practices and meets, chase team goals and climb the leaderboard.',
     tech: ['React Native', 'Expo', 'Supabase', 'Strava'],
+    note: 'This client project is no longer active.',
     url: null,
   },
   {

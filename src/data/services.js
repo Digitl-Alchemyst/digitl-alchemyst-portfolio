@@ -1,6 +1,8 @@
 import {
   HiArrowPath,
   HiBolt,
+  HiBugAnt,
+  HiBuildingOffice2,
   HiBuildingStorefront,
   HiCamera,
   HiChatBubbleLeftRight,
@@ -10,6 +12,7 @@ import {
   HiCreditCard,
   HiDevicePhoneMobile,
   HiDocumentMagnifyingGlass,
+  HiFilm,
   HiLockClosed,
   HiMagnifyingGlass,
   HiMap,
@@ -18,6 +21,7 @@ import {
   HiShieldCheck,
   HiSignal,
   HiSwatch,
+  HiUserGroup,
 } from 'react-icons/hi2';
 
 // Work shown as proof on the service cards.
@@ -217,25 +221,71 @@ export const serviceGroups = [
     ],
   },
   {
+    id: 'security',
+    name: 'Security testing',
+    heading: ['Security', 'testing'],
+    intro:
+      'All testing is authorized. We agree on the scope, dates and rules in writing before anything starts, and you get a report with fixes in order of priority.',
+    services: [
+      {
+        icon: HiBugAnt,
+        title: 'Penetration testing',
+        description:
+          'I test your network and web apps the way an attacker would, then show you what I got into and how to close it.',
+        tech: ['Networks', 'Web apps', 'APIs'],
+      },
+      {
+        icon: HiShieldCheck,
+        title: 'Security audits & hardening',
+        description:
+          'A review of your servers, accounts, access rules and code, followed by the work to tighten what is loose.',
+        tech: ['Servers', 'Cloud accounts', 'Access rules', 'Code review'],
+        proof: [work.accessVault],
+      },
+      {
+        icon: HiBuildingOffice2,
+        title: 'Physical penetration testing',
+        description:
+          'A building security assessment and hands-on access tests that check whether doors, locks, badges and front desks stop a stranger.',
+        tech: ['Building assessments', 'Access testing'],
+      },
+      {
+        icon: HiUserGroup,
+        title: 'Social engineering assessments',
+        description:
+          'Practice phishing emails and pretext calls that show how staff respond, with training that builds better habits and blames no one.',
+        tech: ['Phishing simulations', 'Pretexting tests', 'Staff training'],
+      },
+    ],
+  },
+  {
     id: 'brand',
-    name: 'Brand & marketing',
-    heading: ['Brand &', 'marketing'],
+    name: 'Creative & marketing',
+    heading: ['Creative &', 'marketing'],
     services: [
       {
         icon: HiSwatch,
-        title: 'Branding & design',
+        title: 'Graphic design & branding',
         description:
           'Logos, graphics and interface design that make the business and its site look like one thing.',
         tech: ['Figma', 'Photoshop', 'Affinity Photo'],
-        proof: [work.decima],
+        portfolio: '/services/creative#design',
+      },
+      {
+        icon: HiFilm,
+        title: 'Video editing & motion',
+        description:
+          'Promos, product demos, tutorials and 3D previews, edited for your site, ads and social pages.',
+        tech: ['Premiere Pro', 'After Effects', 'DaVinci Resolve'],
+        portfolio: '/services/creative#video',
       },
       {
         icon: HiCamera,
-        title: 'Photography & video',
+        title: 'Photography',
         description:
-          'Original photos of your work and place, and edited video for your site, ads and social pages.',
-        tech: ['Lightroom', 'Premiere Pro', 'After Effects', 'DaVinci Resolve'],
-        proof: [work.photography, work.decima],
+          'Original photos of your work, place and people, edited and sized for wherever you use them.',
+        tech: ['Lightroom', 'Photoshop'],
+        portfolio: '/services/creative#photography',
       },
       {
         icon: HiMagnifyingGlass,

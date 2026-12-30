@@ -17,10 +17,10 @@ import {
 import skillIcons from '@/data/skillIcons';
 
 const counters = [
-  { end: 13, label: 'Years of experience' },
-  { end: 42, label: 'Satisfied Clients' },
-  { end: 28, label: 'Projects Completed' },
-  { end: 64, label: 'Open Source Contributions' },
+  { end: 16, label: 'Years of Experience' },
+  { end: 58, label: 'Satisfied Clients' },
+  { end: 142, label: 'Projects Completed' },
+  { end: 85, label: 'Open Source Contributions' },
 ];
 
 const SkillRows = () =>

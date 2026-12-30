@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { HiArrowRight } from 'react-icons/hi2';
 import { RxArrowTopRight } from 'react-icons/rx';
 import Reveal from '@/c/Reveal';
 
@@ -32,7 +33,8 @@ const ProofLink = ({ item }) => {
 // The original Services page's purple panel with its blue icon, plus the tools
 // used and links to real work. `wide` puts the service's points beside the text.
 const ServiceCard = ({ service, wide = false }) => {
-  const { description, icon: Icon, points, proof, tech, title } = service;
+  const { description, icon: Icon, points, portfolio, proof } = service;
+  const { tech, title } = service;
   const Title = wide ? 'h2' : 'h3';
 
   return (
@@ -48,12 +50,21 @@ const ServiceCard = ({ service, wide = false }) => {
         </Title>
         <p className='text-sm !leading-normal md:text-base'>{description}</p>
         <div className='mt-4 text-xs text-sky-300'>{tech.join(' / ')}</div>
-        <div className='mt-auto flex flex-wrap items-center gap-x-5 pt-4 text-sm'>
-          <span className='text-accent2'>See it in</span>
-          {proof.map((item) => (
-            <ProofLink key={item.title} item={item} />
-          ))}
-        </div>
+        {proof && (
+          <div className='mt-auto flex flex-wrap items-center gap-x-5 pt-4 text-sm'>
+            <span className='text-accent2'>See it in</span>
+            {proof.map((item) => (
+              <ProofLink key={item.title} item={item} />
+            ))}
+          </div>
+        )}
+        {portfolio && (
+          <div className='mt-auto pt-4 text-sm'>
+            <Link href={portfolio} className={linkStyle}>
+              See the portfolio <HiArrowRight aria-hidden='true' />
+            </Link>
+          </div>
+        )}
       </div>
       {points && (
         <ul className='flex-1 space-y-4 border-accent2/30 lg:border-l lg:pl-14'>

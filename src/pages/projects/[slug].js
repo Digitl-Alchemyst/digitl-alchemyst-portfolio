@@ -51,8 +51,10 @@ const Shot = ({ shot, title, phone = false }) => (
         alt={`${title}: ${shot.caption}`}
         width={phone ? 780 : 1600}
         height={phone ? 1688 : 1000}
-        className={`w-full rounded-lg border border-white/10 object-cover object-top transition-opacity duration-300 hover:opacity-80 ${
-          phone ? 'aspect-[390/844]' : 'aspect-[16/10]'
+        className={`w-full object-cover object-top transition-opacity duration-300 hover:opacity-80 ${
+          phone
+            ? 'aspect-[390/844] rounded-[2rem] border-[7px] border-[#05070d] ring-1 ring-slate-500'
+            : 'aspect-[16/10] rounded-lg border border-white/10'
         }`}
       />
     </a>

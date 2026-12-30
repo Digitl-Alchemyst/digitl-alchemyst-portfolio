@@ -9,7 +9,7 @@ const Services = () => {
       title='Services'
       heading='My Services'
       dimBulb
-      intro='I can take a project from first idea to launch and keep it running afterward. Hire me for one piece or the whole thing. Each service links to work where I have done it.'
+      intro='I can take a project from first idea to launch and keep it running afterward. Hire me for one piece or the whole thing. Most services link to work where I have done them.'
     >
       <nav
         aria-label='Service types'
@@ -32,7 +32,14 @@ const Services = () => {
             {group.heading[0]}{' '}
             <span className='text-accent2'>{group.heading[1]}</span>
           </h2>
-          <div className='grid gap-6 md:grid-cols-2 lg:grid-cols-3'>
+          {group.intro && (
+            <p className='mx-auto mb-8 max-w-3xl text-center'>{group.intro}</p>
+          )}
+          <div
+            className={`grid gap-6 md:grid-cols-2 ${
+              group.services.length === 4 ? '' : 'lg:grid-cols-3'
+            }`}
+          >
             {group.services.map((service) => (
               <ServiceCard key={service.title} service={service} />
             ))}

@@ -38,7 +38,6 @@ const details = {
       },
     ],
     shots: [
-      ['untelevised-media-dark', 'Home page in the dark theme'],
       ['untelevised-media-breaking', 'Breaking news'],
       ['untelevised-media-factchecks', 'Fact checks with verdicts'],
       ['untelevised-media-archive', 'News archive by year'],
@@ -208,7 +207,6 @@ const details = {
     shots: [
       ['axynite-services', 'Services'],
       ['axynite-casestudies', 'Case studies'],
-      ['axynite-booking', 'Consultation booking'],
     ],
     phones: [['axynite-phone', 'Home page on a phone']],
   },
@@ -274,7 +272,7 @@ const details = {
     phones: [['global-intifada-phone', 'Home page on a phone']],
   },
   'all-run': {
-    status: 'Client project: a website and a mobile app.',
+    status: 'This client project is no longer active.',
     overview: [
       'All Run is the app for cross country teams to track progress. Coaches see who is coming to practice and how the season is building, and runners see where they stand.',
       'Runs can be typed in by hand or brought over from Strava. Every one counts toward the team’s goals and the leaderboard.',
@@ -550,7 +548,7 @@ const details = {
       'Next.js and React on Supabase',
       'Marketing site with a working chart demo',
     ],
-    shots: [['roots-lower', 'Start with what you want to know']],
+    shots: [['roots-lower', 'Family lines crossing the Atlantic']],
     phones: [['roots-phone', 'The site on a phone']],
   },
   quickmenu: {
