@@ -71,7 +71,7 @@ const Work = () => {
         >
           Game & comic stores
         </h3>
-        <div className='grid gap-8 md:grid-cols-2 lg:grid-cols-3'>
+        <div className='grid gap-8 lg:grid-cols-2'>
           {gameStores.map((item) => (
             <ShowcaseCard key={item.title} item={item} />
           ))}

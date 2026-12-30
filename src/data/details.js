@@ -441,7 +441,7 @@ const details = {
   },
   'gamers-guild-az': {
     status:
-      'Client work, August 2023 to January 2024. The store now runs as Gamers Guild USA.',
+      'Client work, August 2023 to January 2024. The store now runs as Gamers Guild USA. The screenshot shows the store today, which may have changed since.',
     overview: [
       'Gamers Guild AZ sells board games, miniatures and trading cards. I worked on the Shopify store, its search rankings and its email marketing.',
     ],

@@ -268,9 +268,11 @@ export const gameStores = [
     title: 'Gamers Guild AZ',
     slug: 'gamers-guild-az',
     tag: 'Board games, miniatures & cards',
+    img: '/shots/gamers-guild-az-home.webp',
     description:
       'Developed and tuned the Shopify store, with a customized theme, better search rankings and automated email campaigns.',
     tech: ['Shopify', 'SEO', 'Email marketing'],
+    note: storeNote,
     url: 'https://www.gamersguildusa.com',
     cta: 'Visit Gamers Guild',
   },
