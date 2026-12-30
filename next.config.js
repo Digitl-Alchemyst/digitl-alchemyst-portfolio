@@ -14,10 +14,8 @@ const nextConfig = {
         destination: '/Steven-Watkins-Resume.pdf',
         permanent: false,
       },
-      // Retired from display: placeholder testimonials and dead service links.
-      // The page files are kept.
+      // Retired from display: placeholder testimonials. The page file is kept.
       { source: '/testimonials', destination: '/', permanent: false },
-      { source: '/services', destination: '/#services', permanent: false },
     ];
   },
 };

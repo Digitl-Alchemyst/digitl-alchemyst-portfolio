@@ -1,65 +1,46 @@
-import ServiceSlider from '@/c/ServiceSlider';
-import Bulb from '@/c/Bulb';
-import Layout from '@/c/Layout';
-import { motion } from 'framer-motion';
-import { fadeIn } from '#/variants';
-import Head from 'next/head';
+import PageShell from '@/c/PageShell';
+import ServiceCard from '@/c/ServiceCard';
+import ConnectRow from '@/c/ConnectRow';
+import { leadService, serviceGroups } from '@/data/services';
 
 const Services = () => {
   return (
-    <>
-      <Head>
-        <title>Steven Watkins | My Services</title>
-      </Head>
-
-      <main className='h-[100vh]'>
-        <Layout className='w-screen'>
-          <Bulb />
-
-          {/* Page Content */}
-          <div className='flex h-full flex-col items-center gap-x-6 lg:flex-row xl:justify-center'>
-            {/* Text  */}
-            <div className='flex flex-col justify-center'>
-              <motion.h2
-                variants={fadeIn('up', 0.2)}
-                initial='hidden'
-                animate='show'
-                exit='hidden'
-                className='h2'
-              >
-                My Services <span className='text-accent'>.</span>
-              </motion.h2>
-              <motion.p
-                variants={fadeIn('up', 0.4)}
-                initial='hidden'
-                animate='show'
-                exit='hidden'
-                className='mx-auto mb-10 max-w-[500px] rounded-lg border border-solid border-accent2/30 bg-slate-700/80 px-3 py-5 text-xs text-sky-300 md:text-sm xl:mx-0 xl:mb-10 xl:max-w-[850px] xl:px-4 xl:text-base'
-              >
-                I am a versatile freelance developer, committed to providing a
-                diverse array of services aimed at turning your visionary
-                concepts into tangible realities. With a keen artistic eye and a
-                dedication to craftsmanship, I stand ready to breathe life into
-                your projects, channeling my skills to transform your
-                imaginative concepts into impactful and engaging digital
-                experiences.
-              </motion.p>
-            </div>
-
-            {/* Slider  */}
-            <motion.div
-              variants={fadeIn('down', 0.6)}
-              initial='hidden'
-              animate='show'
-              exit='hidden'
-              className='flex w-full xl:max-w-none'
-            >
-              <ServiceSlider />
-            </motion.div>
+    <PageShell
+      title='Services'
+      heading='My Services'
+      dimBulb
+      intro='I can take a project from first idea to launch and keep it running afterward. Hire me for one piece or the whole thing. Each service links to work where I have done it.'
+    >
+      <nav
+        aria-label='Service types'
+        className='-mt-8 mb-12 flex flex-wrap justify-center gap-3'
+      >
+        {serviceGroups.map((group) => (
+          <a
+            key={group.id}
+            href={`#${group.id}`}
+            className='rounded-full border border-accent/40 bg-accent/10 px-4 py-2 text-sm text-sky-200 transition-colors duration-300 hover:border-accent2 hover:text-accent2'
+          >
+            {group.name}
+          </a>
+        ))}
+      </nav>
+      <ServiceCard service={leadService} wide />
+      {serviceGroups.map((group) => (
+        <section key={group.id} id={group.id} className='mt-20 scroll-mt-28'>
+          <h2 className='h2 text-center'>
+            {group.heading[0]}{' '}
+            <span className='text-accent2'>{group.heading[1]}</span>
+          </h2>
+          <div className='grid gap-6 md:grid-cols-2 lg:grid-cols-3'>
+            {group.services.map((service) => (
+              <ServiceCard key={service.title} service={service} />
+            ))}
           </div>
-        </Layout>
-      </main>
-    </>
+        </section>
+      ))}
+      <ConnectRow />
+    </PageShell>
   );
 };
 

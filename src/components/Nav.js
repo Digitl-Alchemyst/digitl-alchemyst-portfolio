@@ -5,6 +5,7 @@ import {
   HiDevicePhoneMobile,
   HiEnvelope,
   HiHome,
+  HiRectangleGroup,
   HiTrophy,
 } from 'react-icons/hi2';
 import Link from 'next/link';
@@ -13,6 +14,7 @@ import { useRouter } from 'next/router';
 //  Navigation Menu Links
 const navLinks = [
   { name: 'home', path: '/', icon: <HiHome /> },
+  { name: 'services', path: '/services', icon: <HiRectangleGroup /> },
   { name: 'businesses', path: '/work', icon: <HiBriefcase /> },
   { name: 'live apps', path: '/apps', icon: <HiDevicePhoneMobile /> },
   { name: 'projects', path: '/projects', icon: <HiCodeBracket /> },
@@ -33,7 +35,7 @@ const Nav = () => {
             <Link
               className={`${
                 link.path === pathname && 'text-accent'
-              } group relative flex items-center p-2 transition-all duration-300 hover:text-accent2 xl:p-0`}
+              } group relative flex items-center p-1.5 transition-all duration-300 hover:text-accent2 xl:p-0`}
               href={link.path}
               key={index}
               aria-label={link.name}

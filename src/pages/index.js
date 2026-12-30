@@ -115,6 +115,12 @@ const Home = () => {
                 </div>
               ))}
             </dl>
+            <Link
+              href='/services'
+              className='mt-6 inline-block py-3 font-semibold text-accent hover:text-accent2'
+            >
+              See all my services
+            </Link>
           </Section>
 
           <Section id='awards' title='Awards and achievements'>
