@@ -11,7 +11,8 @@ export const skills = [
       'Lua',
       'PHP',
       'HTML',
-      'CSS / Sass',
+      'CSS',
+      'Sass',
     ],
   },
   {
@@ -160,6 +161,38 @@ export const skills = [
       'Autodesk',
       'Substance Designer',
       'WoW addon development',
+    ],
+  },
+];
+
+// Shown on the skills page only, to keep the resume short.
+export const moreSkills = [
+  {
+    title: 'Everyday tools',
+    items: [
+      'Git',
+      'GitHub',
+      'Dependabot',
+      'npm',
+      'Jira',
+      'React DnD',
+      'HTTPS',
+      'Networking',
+      'Cloud hosting',
+    ],
+  },
+  {
+    title: 'Operating systems',
+    items: [
+      'Windows',
+      'Ubuntu',
+      'Linux Mint',
+      'Fedora',
+      'openSUSE',
+      'Kali Linux',
+      'Arch Linux',
+      'CentOS',
+      'Android',
     ],
   },
 ];

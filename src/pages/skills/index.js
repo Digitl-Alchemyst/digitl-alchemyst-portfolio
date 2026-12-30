@@ -6,8 +6,14 @@ import { slideIn } from '#/variants';
 import useReducedMotion from '@/hooks/useReducedMotion';
 import Avatar from '@/c/Avatar';
 import Layout from '@/c/Layout';
+import SkillIcon from '@/c/SkillIcon';
 import { achievements, awards } from '@/data/site';
-import { certifications, contributions, skills } from '@/data/skills';
+import {
+  certifications,
+  contributions,
+  moreSkills,
+  skills,
+} from '@/data/skills';
 import skillIcons from '@/data/skillIcons';
 
 const counters = [
@@ -18,7 +24,7 @@ const counters = [
 ];
 
 const SkillRows = () =>
-  skills.map((group) => (
+  [...skills, ...moreSkills].map((group) => (
     <div
       key={group.title}
       className='flex w-full flex-col items-center gap-x-4 px-2 text-accent2 md:flex-row'
@@ -27,25 +33,9 @@ const SkillRows = () =>
         {group.title}
       </h3>
       <ul className='mb-2 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-accent md:justify-start'>
-        {group.items.map((item) => {
-          const Icon = skillIcons[item];
-          return (
-            <li
-              key={item}
-              title={item}
-              className={Icon ? 'text-2xl' : 'text-sm'}
-            >
-              {Icon ? (
-                <>
-                  <Icon aria-hidden='true' />
-                  <span className='sr-only'>{item}</span>
-                </>
-              ) : (
-                item
-              )}
-            </li>
-          );
-        })}
+        {group.items.map((item) => (
+          <SkillIcon key={item} name={item} Icon={skillIcons[item]} />
+        ))}
       </ul>
     </div>
   ));
